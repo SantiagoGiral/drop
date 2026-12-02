@@ -5,3 +5,5 @@ scripts/
 templates/
 README.md
 /.assetsignore
+/.gitignore
+*.xlsx

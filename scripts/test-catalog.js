@@ -12,7 +12,7 @@ const published = data.products.filter((p) => p.status === 'published');
 const drafts = data.products.filter((p) => p.status === 'draft');
 const totalProducts = published.length;
 
-assert.equal(published.length, 29, 'los 29 productos del catálogo están publicados');
+assert.equal(published.length, 41, 'los 41 productos del catálogo están publicados');
 assert.equal(drafts.length, 0, 'no quedan productos en estado borrador');
 for (const [id, price] of expectedCore) {
   const item = published.find((p) => p.dropiId === id);

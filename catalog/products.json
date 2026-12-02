@@ -317,453 +317,1069 @@
       "id": "dropi-2019472",
       "dropiId": "2019472",
       "slug": "organizador-de-zapatos-multiestante-x7nv-2019472",
-      "status": "draft",
-      "name": "ORGANIZADOR DE ZAPATOS MULTIESTANTE X7nv",
-      "category": "Hogar",
+      "status": "published",
+      "name": "Organizador de Zapatos Multiestante 7 Niveles",
+      "category": "Hogar · Organización",
+      "salePriceCop": 73900,
       "cardDescription": "Organiza tus zapatos aprovechando mejor el espacio vertical. Su diseño de varios niveles ayuda a mantener el calzado ordenado y a la vista.",
       "description": [
         "Organiza tus zapatos aprovechando mejor el espacio vertical. Su diseño de varios niveles ayuda a mantener el calzado ordenado y a la vista."
       ],
-      "features": [],
+      "features": [
+        {
+          "label": "Medidas",
+          "value": "65 × 24 × 26 cm"
+        },
+        {
+          "label": "",
+          "value": "Incluye 5 bases y 12 laterales"
+        },
+        {
+          "label": "",
+          "value": "Fabricado en Colombia"
+        },
+        {
+          "label": "",
+          "value": "Garantía de 3 meses por defectos de fábrica"
+        },
+        {
+          "label": "Contenido del paquete",
+          "value": "5 bases y 12 laterales"
+        }
+      ],
       "notices": [],
       "images": [
         {
-          "src": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2019472/17653875371723569383GIF%202%20ESTRUCT%20NIVELES%20WEBP.webp",
-          "alt": "Imagen de ORGANIZADOR DE ZAPATOS MULTIESTANTE X7nv",
-          "previewSrc": "img/dropi-preview/dropi-2019472.webp"
+          "src": "img/dropi-preview/dropi-2019472.webp",
+          "alt": "Organizador de Zapatos Multiestante 7 Niveles"
         }
       ],
       "variants": [],
       "seo": {
-        "title": "ORGANIZADOR DE ZAPATOS MULTIESTANTE X7nv | Casa Clara (borrador)",
-        "description": "Ficha en preparación para ORGANIZADOR DE ZAPATOS MULTIESTANTE X7nv."
-      },
-      "proposalStatus": "propuesto",
-      "proposedSalePriceCop": 73900,
-      "draftMeasures": "65 × 24 × 26 cm",
-      "draftFeatures": [
-        "Incluye 5 bases y 12 laterales",
-        "Fabricado en Colombia",
-        "Garantía de 3 meses por defectos de fábrica"
-      ],
-      "draftPackageContents": "5 bases y 12 laterales"
+        "title": "Organizador de Zapatos Multiestante 7 Niveles | Casa Clara Colombia",
+        "description": "Organiza tus zapatos aprovechando mejor el espacio vertical. Su diseño de varios niveles ayuda a mantener el calzado ordenado y a la vista. Precio: $73.900 COP."
+      }
     },
     {
       "id": "dropi-1829387",
       "dropiId": "1829387",
       "slug": "zapatero-organizador-plegable-6-niveles-1829387",
-      "status": "draft",
+      "status": "published",
       "name": "Zapatero Organizador Plegable 6 Niveles",
-      "category": "Hogar · Natural Home · Otro",
+      "category": "Hogar · Organización",
+      "salePriceCop": 111000,
       "cardDescription": "Una solución práctica para mantener el calzado organizado. Su estructura plegable facilita guardarlo cuando necesitas liberar espacio y su montaje es sencillo, sin herramientas.",
       "description": [
         "Una solución práctica para mantener el calzado organizado. Su estructura plegable facilita guardarlo cuando necesitas liberar espacio y su montaje es sencillo, sin herramientas."
       ],
-      "features": [],
+      "features": [
+        {
+          "label": "Medidas",
+          "value": "Armado: aprox. 105 × 26 × 34 cm. Plegado: aprox. 18 × 26 × 34 cm."
+        },
+        {
+          "label": "",
+          "value": "6 niveles"
+        },
+        {
+          "label": "",
+          "value": "Disponible en blanco y negro"
+        },
+        {
+          "label": "",
+          "value": "Montaje sin herramientas"
+        },
+        {
+          "label": "",
+          "value": "Garantía de 30 días por defectos de fábrica"
+        }
+      ],
       "notices": [],
       "images": [
         {
-          "src": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1829387/1754773527ChatGPT%20Image%209%20ago%202025,%2015_55_44.png",
-          "alt": "Imagen de Zapatero Organizador Plegable 6 Niveles",
-          "previewSrc": "img/dropi-preview/dropi-1829387.png"
+          "src": "img/dropi-preview/dropi-1829387.png",
+          "alt": "Zapatero Organizador Plegable 6 Niveles"
         }
       ],
       "variants": [],
-      "seo": {
-        "title": "Zapatero Organizador Plegable 6 Niveles | Casa Clara (borrador)",
-        "description": "Ficha en preparación para Zapatero Organizador Plegable 6 Niveles."
-      },
-      "proposalStatus": "pendiente_variante",
-      "proposedSalePriceCop": null,
-      "draftMeasures": "Armado: aprox. 105 × 26 × 34 cm. Plegado: aprox. 18 × 26 × 34 cm.",
-      "draftFeatures": [
-        "6 niveles",
-        "Disponible en blanco y negro",
-        "Montaje sin herramientas",
-        "Garantía de 30 días por defectos de fábrica"
-      ],
-      "draftPackageContents": null,
-      "draftVariants": {
+      "selectVariants": {
         "label": "Color",
         "options": [
-          "Blanco",
-          "Negro"
+          {
+            "name": "Blanco",
+            "priceCop": 111000
+          },
+          {
+            "name": "Negro",
+            "priceCop": 111000
+          }
         ]
       },
-      "draftOffers": [
-        {
-          "name": "Blanco",
-          "priceCop": 111000
-        },
-        {
-          "name": "Negro",
-          "priceCop": 111000
-        }
-      ]
+      "seo": {
+        "title": "Zapatero Organizador Plegable 6 Niveles | Casa Clara Colombia",
+        "description": "Una solución práctica para mantener el calzado organizado. Su estructura plegable facilita guardarlo cuando necesitas liberar espacio y su montaje es…"
+      }
     },
     {
       "id": "dropi-805983",
       "dropiId": "805983",
       "slug": "dispensador-de-huevos-organizador-x4-uni-805983",
-      "status": "draft",
-      "name": "DISPENSADOR DE HUEVOS ORGANIZADOR X4 UNI",
-      "category": "Hogar",
+      "status": "published",
+      "name": "Dispensador Organizador de Huevos x4",
+      "category": "Cocina · Organización",
+      "salePriceCop": 71900,
       "cardDescription": "Mantén los huevos organizados dentro del refrigerador con este set de cuatro organizadores. Cada unidad tiene capacidad aproximada para 12 a 14 huevos, según su tamaño.",
       "description": [
         "Mantén los huevos organizados dentro del refrigerador con este set de cuatro organizadores. Cada unidad tiene capacidad aproximada para 12 a 14 huevos, según su tamaño."
       ],
-      "features": [],
+      "features": [
+        {
+          "label": "",
+          "value": "Incluye 4 organizadores"
+        },
+        {
+          "label": "",
+          "value": "Tono beige o crema"
+        },
+        {
+          "label": "",
+          "value": "Fabricado en Colombia"
+        },
+        {
+          "label": "",
+          "value": "Garantía de 1 mes por defectos de fábrica"
+        },
+        {
+          "label": "Contenido del paquete",
+          "value": "4 organizadores de huevos"
+        }
+      ],
       "notices": [],
       "images": [
         {
-          "src": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/805983/1754776901ChatGPT%20Image%209%20ago%202025,%2016_56_19.png",
-          "alt": "Imagen de DISPENSADOR DE HUEVOS ORGANIZADOR X4 UNI",
-          "previewSrc": "img/dropi-preview/dropi-805983.png"
+          "src": "img/dropi-preview/dropi-805983.png",
+          "alt": "Dispensador Organizador de Huevos x4"
         }
       ],
       "variants": [],
       "seo": {
-        "title": "DISPENSADOR DE HUEVOS ORGANIZADOR X4 UNI | Casa Clara (borrador)",
-        "description": "Ficha en preparación para DISPENSADOR DE HUEVOS ORGANIZADOR X4 UNI."
-      },
-      "proposalStatus": "propuesto",
-      "proposedSalePriceCop": 71900,
-      "draftMeasures": null,
-      "draftFeatures": [
-        "Incluye 4 organizadores",
-        "Tono beige o crema",
-        "Fabricado en Colombia",
-        "Garantía de 1 mes por defectos de fábrica"
-      ],
-      "draftPackageContents": "4 organizadores de huevos"
+        "title": "Dispensador Organizador de Huevos x4 | Casa Clara Colombia",
+        "description": "Mantén los huevos organizados dentro del refrigerador con este set de cuatro organizadores. Cada unidad tiene capacidad aproximada para 12 a 14 huevos,…"
+      }
     },
     {
       "id": "dropi-2214563",
       "dropiId": "2214563",
       "slug": "mesa-de-noche-inteligente-premium-2214563",
-      "status": "draft",
-      "name": "MESA DE NOCHE INTELIGENTE PREMIUM",
-      "category": "Bisutería · Moda · Tecnologia · Hogar · Otro",
+      "status": "published",
+      "name": "Mesa de Noche Inteligente Premium",
+      "category": "Tecnología · Hogar",
+      "salePriceCop": 394900,
       "cardDescription": "Una mesa de noche multifuncional que combina almacenamiento y funciones tecnológicas para acompañar tu rutina diaria.",
       "description": [
         "Una mesa de noche multifuncional que combina almacenamiento y funciones tecnológicas para acompañar tu rutina diaria."
       ],
-      "features": [],
+      "features": [
+        {
+          "label": "Medidas",
+          "value": "45 cm de ancho × 60 cm de profundidad × 60 cm de alto"
+        },
+        {
+          "label": "",
+          "value": "Cargador inalámbrico Qi"
+        },
+        {
+          "label": "",
+          "value": "Parlante Bluetooth"
+        },
+        {
+          "label": "",
+          "value": "Luz LED con sensor de movimiento"
+        },
+        {
+          "label": "",
+          "value": "Cajón con apertura por huella"
+        },
+        {
+          "label": "",
+          "value": "Dos cajones"
+        },
+        {
+          "label": "",
+          "value": "Superficie de vidrio templado"
+        },
+        {
+          "label": "",
+          "value": "Puerto USB"
+        },
+        {
+          "label": "",
+          "value": "Tres colores de iluminación LED"
+        },
+        {
+          "label": "",
+          "value": "Color gris"
+        },
+        {
+          "label": "",
+          "value": "Requiere conexión eléctrica"
+        },
+        {
+          "label": "",
+          "value": "Garantía de 10 días por defectos de fábrica"
+        },
+        {
+          "label": "Contenido del paquete",
+          "value": "Mesa de noche, cable de alimentación y manual"
+        }
+      ],
       "notices": [],
       "images": [
         {
-          "src": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2214563/1785258618WhatsApp%20Image%202026-07-28%20at%2011.58.46%20AM%20(2).jpeg",
-          "alt": "Imagen de MESA DE NOCHE INTELIGENTE PREMIUM",
-          "previewSrc": "img/dropi-preview/dropi-2214563.jpg"
+          "src": "img/dropi-preview/dropi-2214563.jpg",
+          "alt": "Mesa de Noche Inteligente Premium"
         }
       ],
       "variants": [],
       "seo": {
-        "title": "MESA DE NOCHE INTELIGENTE PREMIUM | Casa Clara (borrador)",
-        "description": "Ficha en preparación para MESA DE NOCHE INTELIGENTE PREMIUM."
-      },
-      "proposalStatus": "propuesto",
-      "proposedSalePriceCop": 394900,
-      "draftMeasures": "45 cm de ancho × 60 cm de profundidad × 60 cm de alto",
-      "draftFeatures": [
-        "Cargador inalámbrico Qi",
-        "Parlante Bluetooth",
-        "Luz LED con sensor de movimiento",
-        "Cajón con apertura por huella",
-        "Dos cajones",
-        "Superficie de vidrio templado",
-        "Puerto USB",
-        "Tres colores de iluminación LED",
-        "Color gris",
-        "Requiere conexión eléctrica",
-        "Garantía de 10 días por defectos de fábrica"
-      ],
-      "draftPackageContents": "Mesa de noche, cable de alimentación y manual"
+        "title": "Mesa de Noche Inteligente Premium | Casa Clara Colombia",
+        "description": "Una mesa de noche multifuncional que combina almacenamiento y funciones tecnológicas para acompañar tu rutina diaria. Precio: $394.900 COP."
+      }
     },
     {
       "id": "dropi-2272811",
       "dropiId": "2272811",
       "slug": "combo-closet-3-cuerpos-aspiradora-robot-2272811",
-      "status": "draft",
-      "name": "COMBO CLOSET 3 CUERPOS+ASPIRADORA ROBOT",
-      "category": "Hogar",
+      "status": "published",
+      "name": "Combo Clóset 3 Cuerpos + Aspiradora Robot",
+      "category": "Hogar · Limpieza",
+      "salePriceCop": 120900,
       "cardDescription": "Un combo práctico para apoyar la organización del hogar y la limpieza diaria. Incluye un clóset de tela para guardar ropa y accesorios, y una aspiradora robot multifunción.",
       "description": [
         "Un combo práctico para apoyar la organización del hogar y la limpieza diaria. Incluye un clóset de tela para guardar ropa y accesorios, y una aspiradora robot multifunción."
       ],
-      "features": [],
+      "features": [
+        {
+          "label": "",
+          "value": "Clóset con compartimentos y espacios para colgar"
+        },
+        {
+          "label": "",
+          "value": "Aspiradora robot 3 en 1: barre, aspira y trapea"
+        },
+        {
+          "label": "Contenido del paquete",
+          "value": "Clóset de tela y aspiradora robot"
+        }
+      ],
       "notices": [],
       "images": [
         {
-          "src": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2272811/070b81a5-8c3a-433a-9e71-327a333d8b79.jpeg",
-          "alt": "Imagen de COMBO CLOSET 3 CUERPOS+ASPIRADORA ROBOT",
-          "previewSrc": "img/dropi-preview/dropi-2272811.jpg"
+          "src": "img/dropi-preview/dropi-2272811.jpg",
+          "alt": "Combo Clóset 3 Cuerpos + Aspiradora Robot"
         }
       ],
       "variants": [],
       "seo": {
-        "title": "COMBO CLOSET 3 CUERPOS+ASPIRADORA ROBOT | Casa Clara (borrador)",
-        "description": "Ficha en preparación para COMBO CLOSET 3 CUERPOS+ASPIRADORA ROBOT."
-      },
-      "proposalStatus": "propuesto",
-      "proposedSalePriceCop": 120900,
-      "draftMeasures": null,
-      "draftFeatures": [
-        "Clóset con compartimentos y espacios para colgar",
-        "Aspiradora robot 3 en 1: barre, aspira y trapea"
-      ],
-      "draftPackageContents": "Clóset de tela y aspiradora robot"
+        "title": "Combo Clóset 3 Cuerpos + Aspiradora Robot | Casa Clara Colombia",
+        "description": "Un combo práctico para apoyar la organización del hogar y la limpieza diaria. Incluye un clóset de tela para guardar ropa y accesorios, y una aspiradora…"
+      }
     },
     {
       "id": "dropi-1597075",
       "dropiId": "1597075",
       "slug": "organizador-de-zapatos-y-ropa-ruedas-1597075",
-      "status": "draft",
-      "name": "ORGANIZADOR DE ZAPATOS Y ROPA RUEDAS",
-      "category": "Hogar",
+      "status": "published",
+      "name": "Organizador de Zapatos y Ropa con Ruedas",
+      "category": "Hogar · Organización",
+      "salePriceCop": 91900,
       "cardDescription": "Aprovecha mejor el espacio de tu habitación o vestidor con un organizador versátil para guardar zapatos y prendas.",
       "description": [
         "Aprovecha mejor el espacio de tu habitación o vestidor con un organizador versátil para guardar zapatos y prendas."
       ],
-      "features": [],
+      "features": [
+        {
+          "label": "",
+          "value": "Varios compartimentos"
+        },
+        {
+          "label": "",
+          "value": "Con ruedas"
+        },
+        {
+          "label": "",
+          "value": "Materiales de fácil mantenimiento"
+        }
+      ],
       "notices": [],
       "images": [
         {
-          "src": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1597075/1734714349ORGANIZADOR%20DE%20ZAPATOS.PNG",
-          "alt": "Imagen de ORGANIZADOR DE ZAPATOS Y ROPA RUEDAS",
-          "previewSrc": "img/dropi-preview/dropi-1597075.png"
+          "src": "img/dropi-preview/dropi-1597075.png",
+          "alt": "Organizador de Zapatos y Ropa con Ruedas"
         }
       ],
       "variants": [],
       "seo": {
-        "title": "ORGANIZADOR DE ZAPATOS Y ROPA RUEDAS | Casa Clara (borrador)",
-        "description": "Ficha en preparación para ORGANIZADOR DE ZAPATOS Y ROPA RUEDAS."
-      },
-      "proposalStatus": "propuesto",
-      "proposedSalePriceCop": 91900,
-      "draftMeasures": null,
-      "draftFeatures": [
-        "Varios compartimentos",
-        "Con ruedas",
-        "Materiales de fácil mantenimiento"
-      ],
-      "draftPackageContents": null
+        "title": "Organizador de Zapatos y Ropa con Ruedas | Casa Clara Colombia",
+        "description": "Aprovecha mejor el espacio de tu habitación o vestidor con un organizador versátil para guardar zapatos y prendas. Precio: $91.900 COP."
+      }
     },
     {
       "id": "dropi-2190029",
       "dropiId": "2190029",
       "slug": "cesto-ropa-sucia-3-compartimentos-2190029",
-      "status": "draft",
-      "name": "CESTO ROPA SUCIA 3 COMPARTIMENTOS",
-      "category": "Hogar · Aseo · Otro",
+      "status": "published",
+      "name": "Cesto de Ropa Sucia 3 Compartimentos",
+      "category": "Hogar · Lavandería",
+      "salePriceCop": 75900,
       "cardDescription": "Separa la ropa antes de lavarla con este cesto de tres compartimentos. Su diseño permite clasificar prendas y retirar las bolsas de tela para facilitar el traslado.",
       "description": [
         "Separa la ropa antes de lavarla con este cesto de tres compartimentos. Su diseño permite clasificar prendas y retirar las bolsas de tela para facilitar el traslado."
       ],
-      "features": [],
+      "features": [
+        {
+          "label": "",
+          "value": "Tres compartimentos"
+        },
+        {
+          "label": "",
+          "value": "Bolsas de tela removibles"
+        },
+        {
+          "label": "",
+          "value": "Estructura de soporte metálica"
+        },
+        {
+          "label": "",
+          "value": "Tela Oxford"
+        },
+        {
+          "label": "",
+          "value": "Diseño desmontable"
+        },
+        {
+          "label": "Contenido del paquete",
+          "value": "Cesto, estructura de soporte y accesorios de montaje"
+        }
+      ],
       "notices": [],
       "images": [
         {
-          "src": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2190029/1782923593D_NQ_NP_2X_867941-MLA99479473352_112025-F.webp",
-          "alt": "Imagen de CESTO ROPA SUCIA 3 COMPARTIMENTOS",
-          "previewSrc": "img/dropi-preview/dropi-2190029.webp"
+          "src": "img/dropi-preview/dropi-2190029.webp",
+          "alt": "Cesto de Ropa Sucia 3 Compartimentos"
         }
       ],
       "variants": [],
       "seo": {
-        "title": "CESTO ROPA SUCIA 3 COMPARTIMENTOS | Casa Clara (borrador)",
-        "description": "Ficha en preparación para CESTO ROPA SUCIA 3 COMPARTIMENTOS."
-      },
-      "proposalStatus": "propuesto",
-      "proposedSalePriceCop": 75900,
-      "draftMeasures": null,
-      "draftFeatures": [
-        "Tres compartimentos",
-        "Bolsas de tela removibles",
-        "Estructura de soporte metálica",
-        "Tela Oxford",
-        "Diseño desmontable"
-      ],
-      "draftPackageContents": "Cesto, estructura de soporte y accesorios de montaje"
+        "title": "Cesto de Ropa Sucia 3 Compartimentos | Casa Clara Colombia",
+        "description": "Separa la ropa antes de lavarla con este cesto de tres compartimentos. Su diseño permite clasificar prendas y retirar las bolsas de tela para facilitar el…"
+      }
     },
     {
       "id": "dropi-2073846",
       "dropiId": "2073846",
       "slug": "protector-termosellado-premiun-2073846",
-      "status": "draft",
-      "name": "Protector Termosellado Premiun",
-      "category": "Hogar",
+      "status": "published",
+      "name": "Protector de Colchón Termosellado Premium",
+      "category": "Hogar · Descanso",
+      "salePriceCop": 64900,
+      "priceLabel": "Desde",
       "cardDescription": "Protege el colchón de salpicaduras y manchas cotidianas con un protector acolchado, suave y lavable. Su banda elástica ayuda a mantenerlo ajustado al colchón.",
       "description": [
         "Protege el colchón de salpicaduras y manchas cotidianas con un protector acolchado, suave y lavable. Su banda elástica ayuda a mantenerlo ajustado al colchón."
       ],
-      "features": [],
+      "features": [
+        {
+          "label": "Medidas",
+          "value": "Sencillo: 100 × 190 cm; semidoble: 120 × 190 cm; doble: 140 × 190 cm; queen: 160 × 190 cm; king: 200 × 200 cm. Banda lateral aprox. de 35–40 cm."
+        },
+        {
+          "label": "",
+          "value": "Microfibra de poliéster"
+        },
+        {
+          "label": "",
+          "value": "Acolchado"
+        },
+        {
+          "label": "",
+          "value": "Tres capas unidas por termosellado"
+        },
+        {
+          "label": "",
+          "value": "Elástico alrededor"
+        },
+        {
+          "label": "",
+          "value": "Lavable y de secado rápido"
+        }
+      ],
       "notices": [],
       "images": [
         {
-          "src": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2073846/9d7cd361-550f-4e22-895b-e037fbdba039.webp",
-          "alt": "Imagen de Protector Termosellado Premiun",
-          "previewSrc": "img/dropi-preview/dropi-2073846.webp"
+          "src": "img/dropi-preview/dropi-2073846.webp",
+          "alt": "Protector de Colchón Termosellado Premium"
         }
       ],
       "variants": [],
-      "seo": {
-        "title": "Protector Termosellado Premiun | Casa Clara (borrador)",
-        "description": "Ficha en preparación para Protector Termosellado Premiun."
-      },
-      "proposalStatus": "pendiente_variante",
-      "proposedSalePriceCop": null,
-      "draftMeasures": "Sencillo: 100 × 190 cm; semidoble: 120 × 190 cm; doble: 140 × 190 cm; queen: 160 × 190 cm; king: 200 × 200 cm. Banda lateral aprox. de 35–40 cm.",
-      "draftFeatures": [
-        "Microfibra de poliéster",
-        "Acolchado",
-        "Tres capas unidas por termosellado",
-        "Elástico alrededor",
-        "Lavable y de secado rápido"
-      ],
-      "draftPackageContents": null,
-      "draftVariants": {
+      "selectVariants": {
         "label": "Tamaño",
         "options": [
-          "Sencillo — 100 × 190 cm",
-          "Semidoble — 120 × 190 cm",
-          "Doble — 140 × 190 cm",
-          "Queen — 160 × 190 cm",
-          "King — 200 × 200 cm"
+          {
+            "name": "Sencillo — 100 × 190 cm",
+            "priceText": "Desde $64.900 COP"
+          },
+          {
+            "name": "Semidoble — 120 × 190 cm",
+            "priceText": "Desde $64.900 COP"
+          },
+          {
+            "name": "Doble — 140 × 190 cm",
+            "priceText": "Desde $64.900 COP"
+          },
+          {
+            "name": "Queen — 160 × 190 cm",
+            "priceText": "Desde $64.900 COP"
+          },
+          {
+            "name": "King — 200 × 200 cm",
+            "priceText": "Desde $64.900 COP"
+          }
         ]
       },
-      "draftStartingPriceCop": 64900,
-      "draftOffers": [
-        {
-          "name": "Sencillo — 100 × 190 cm",
-          "priceText": "Desde $64.900 COP"
-        },
-        {
-          "name": "Semidoble — 120 × 190 cm",
-          "priceText": "Desde $64.900 COP"
-        },
-        {
-          "name": "Doble — 140 × 190 cm",
-          "priceText": "Desde $64.900 COP"
-        },
-        {
-          "name": "Queen — 160 × 190 cm",
-          "priceText": "Desde $64.900 COP"
-        },
-        {
-          "name": "King — 200 × 200 cm",
-          "priceText": "Desde $64.900 COP"
-        }
-      ]
+      "seo": {
+        "title": "Protector de Colchón Termosellado Premium | Casa Clara Colombia",
+        "description": "Protege el colchón de salpicaduras y manchas cotidianas con un protector acolchado, suave y lavable. Su banda elástica ayuda a mantenerlo ajustado al…"
+      }
     },
     {
       "id": "dropi-2265163",
       "dropiId": "2265163",
       "slug": "secadora-de-ropa-portatil-plegable-elect-2265163",
-      "status": "draft",
-      "name": "Secadora de Ropa Portátil Plegable Eléct",
-      "category": "Hogar",
+      "status": "published",
+      "name": "Secadora de Ropa Portátil Plegable Eléctrica",
+      "category": "Hogar · Lavandería",
+      "salePriceCop": 83900,
       "cardDescription": "Una alternativa compacta para ayudar a secar la ropa con aire caliente. Su estructura plegable facilita guardarla cuando no está en uso.",
       "description": [
         "Una alternativa compacta para ayudar a secar la ropa con aire caliente. Su estructura plegable facilita guardarla cuando no está en uso."
       ],
-      "features": [],
+      "features": [
+        {
+          "label": "Medidas",
+          "value": "Aprox. 50 cm de alto × 41 cm de ancho × 17 cm de fondo en formato compacto"
+        },
+        {
+          "label": "",
+          "value": "Capacidad indicada por el proveedor: hasta 10 kg"
+        },
+        {
+          "label": "",
+          "value": "Temporizador"
+        },
+        {
+          "label": "",
+          "value": "Circulación de aire caliente"
+        },
+        {
+          "label": "",
+          "value": "Diseño plegable"
+        },
+        {
+          "label": "Contenido del paquete",
+          "value": "Secadora, soporte para prendas, adaptador de corriente y accesorios según presentación"
+        }
+      ],
       "notices": [],
       "images": [
         {
-          "src": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2265163/bba92d9e-deab-4445-8c88-021153f770f0.jpeg",
-          "alt": "Imagen de Secadora de Ropa Portátil Plegable Eléct",
-          "previewSrc": "img/dropi-preview/dropi-2265163.jpg"
+          "src": "img/dropi-preview/dropi-2265163.jpg",
+          "alt": "Secadora de Ropa Portátil Plegable Eléctrica"
         }
       ],
       "variants": [],
       "seo": {
-        "title": "Secadora de Ropa Portátil Plegable Eléct | Casa Clara (borrador)",
-        "description": "Ficha en preparación para Secadora de Ropa Portátil Plegable Eléct."
-      },
-      "proposalStatus": "propuesto",
-      "proposedSalePriceCop": 83900,
-      "draftMeasures": "Aprox. 50 cm de alto × 41 cm de ancho × 17 cm de fondo en formato compacto",
-      "draftFeatures": [
-        "Capacidad indicada por el proveedor: hasta 10 kg",
-        "Temporizador",
-        "Circulación de aire caliente",
-        "Diseño plegable"
-      ],
-      "draftPackageContents": "Secadora, soporte para prendas, adaptador de corriente y accesorios según presentación"
+        "title": "Secadora de Ropa Portátil Plegable Eléctrica | Casa Clara Colombia",
+        "description": "Una alternativa compacta para ayudar a secar la ropa con aire caliente. Su estructura plegable facilita guardarla cuando no está en uso. Precio: $83.900 COP."
+      }
     },
     {
       "id": "dropi-1906551",
       "dropiId": "1906551",
       "slug": "organizador-beige-cafe-x3-prodehogar-1906551",
-      "status": "draft",
-      "name": "Organizador beige-cafe x3 Prodehogar",
-      "category": "Hogar",
+      "status": "published",
+      "name": "Organizador 3 Niveles Tipo Ratán Prodehogar",
+      "category": "Hogar · Organización",
+      "salePriceCop": 225900,
       "cardDescription": "Añade almacenamiento práctico a distintos espacios con este organizador de tres niveles y acabado tipo ratán.",
       "description": [
         "Añade almacenamiento práctico a distintos espacios con este organizador de tres niveles y acabado tipo ratán."
       ],
-      "features": [],
+      "features": [
+        {
+          "label": "",
+          "value": "Tres niveles o cajones"
+        },
+        {
+          "label": "",
+          "value": "Acabado tipo ratán"
+        },
+        {
+          "label": "",
+          "value": "Color beige-café"
+        },
+        {
+          "label": "",
+          "value": "Plástico ligero y fácil de limpiar"
+        },
+        {
+          "label": "",
+          "value": "Diseño ventilado"
+        }
+      ],
       "notices": [],
       "images": [
         {
-          "src": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1906551/1756134863gabeta_beige_cafe_zoom.jpg",
-          "alt": "Imagen de Organizador beige-cafe x3 Prodehogar",
-          "previewSrc": "img/dropi-preview/dropi-1906551.jpg"
+          "src": "img/dropi-preview/dropi-1906551.jpg",
+          "alt": "Organizador 3 Niveles Tipo Ratán Prodehogar"
         }
       ],
       "variants": [],
       "seo": {
-        "title": "Organizador beige-cafe x3 Prodehogar | Casa Clara (borrador)",
-        "description": "Ficha en preparación para Organizador beige-cafe x3 Prodehogar."
-      },
-      "proposalStatus": "propuesto",
-      "proposedSalePriceCop": 225900,
-      "draftMeasures": null,
-      "draftFeatures": [
-        "Tres niveles o cajones",
-        "Acabado tipo ratán",
-        "Color beige-café",
-        "Plástico ligero y fácil de limpiar",
-        "Diseño ventilado"
-      ],
-      "draftPackageContents": null
+        "title": "Organizador 3 Niveles Tipo Ratán Prodehogar | Casa Clara Colombia",
+        "description": "Añade almacenamiento práctico a distintos espacios con este organizador de tres niveles y acabado tipo ratán. Precio: $225.900 COP."
+      }
     },
     {
       "id": "dropi-1879308",
       "dropiId": "1879308",
       "slug": "lampara-led-de-escritorio-plegable-1879308",
-      "status": "draft",
+      "status": "published",
       "name": "Lámpara LED de Escritorio Plegable",
-      "category": "HOGAR · Tecnología",
+      "category": "Tecnología · Iluminación",
+      "salePriceCop": 69900,
       "cardDescription": "Ilumina tu espacio de estudio o trabajo con una lámpara LED plegable y ajustable, fácil de mover y guardar.",
       "description": [
         "Ilumina tu espacio de estudio o trabajo con una lámpara LED plegable y ajustable, fácil de mover y guardar."
       ],
-      "features": [],
+      "features": [
+        {
+          "label": "Medidas",
+          "value": "Altura extendida aprox. 35 cm; base de 12 × 12 cm; brazo aprox. 25–30 cm; peso aprox. 500 g"
+        },
+        {
+          "label": "",
+          "value": "Iluminación LED de bajo consumo"
+        },
+        {
+          "label": "",
+          "value": "Brazo ajustable"
+        },
+        {
+          "label": "",
+          "value": "Varios niveles de intensidad según proveedor"
+        },
+        {
+          "label": "",
+          "value": "Diseño plegable y portátil"
+        }
+      ],
       "notices": [],
       "images": [
         {
-          "src": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1879308/1752861425ssstik.io__ma1_lyyn_1752780193668.gif",
-          "alt": "Imagen de Lámpara LED de Escritorio Plegable",
-          "previewSrc": "img/dropi-preview/dropi-1879308.gif"
+          "src": "img/dropi-preview/dropi-1879308.gif",
+          "alt": "Lámpara LED de Escritorio Plegable"
         }
       ],
       "variants": [],
       "seo": {
-        "title": "Lámpara LED de Escritorio Plegable | Casa Clara (borrador)",
-        "description": "Ficha en preparación para Lámpara LED de Escritorio Plegable."
-      },
-      "proposalStatus": "propuesto",
-      "proposedSalePriceCop": 69900,
-      "draftMeasures": "Altura extendida aprox. 35 cm; base de 12 × 12 cm; brazo aprox. 25–30 cm; peso aprox. 500 g",
-      "draftFeatures": [
-        "Iluminación LED de bajo consumo",
-        "Brazo ajustable",
-        "Varios niveles de intensidad según proveedor",
-        "Diseño plegable y portátil"
+        "title": "Lámpara LED de Escritorio Plegable | Casa Clara Colombia",
+        "description": "Ilumina tu espacio de estudio o trabajo con una lámpara LED plegable y ajustable, fácil de mover y guardar. Precio: $69.900 COP."
+      }
+    },
+    {
+      "id": "dropi-1644163",
+      "dropiId": "1644163",
+      "slug": "organizador-de-tapas-y-sartenes-1644163",
+      "status": "published",
+      "filterCategory": "cocina",
+      "name": "Organizador de Tapas y Sartenes",
+      "category": "Cocina · Organización",
+      "salePriceCop": 77900,
+      "cardDescription": "Mantén sartenes, tapas y ollas ordenados y a la mano dentro de tus gabinetes o sobre la encimera, aprovechando mejor el espacio de la cocina.",
+      "description": [
+        "Mantén sartenes, tapas y ollas ordenados y a la mano dentro de tus gabinetes o sobre la encimera, aprovechando mejor el espacio de la cocina."
       ],
-      "draftPackageContents": null
+      "features": [
+        {
+          "label": "",
+          "value": "Ideal para organizar tapas, sartenes y bandejas"
+        },
+        {
+          "label": "",
+          "value": "Ayuda a aprovechar el espacio en gabinetes y encimeras"
+        },
+        {
+          "label": "",
+          "value": "Facilita el acceso rápido al cocinar"
+        }
+      ],
+      "notices": [],
+      "images": [
+        {
+          "src": "img/dropi-preview/dropi-1644163.png",
+          "alt": "Organizador de tapas y sartenes para cocina"
+        }
+      ],
+      "variants": [],
+      "seo": {
+        "title": "Organizador de Tapas y Sartenes | Casa Clara Colombia",
+        "description": "Mantén sartenes, tapas y ollas ordenados y a la mano dentro de tus gabinetes o sobre la encimera, aprovechando mejor el espacio de la cocina. Precio:…"
+      }
+    },
+    {
+      "id": "dropi-914074",
+      "dropiId": "914074",
+      "slug": "dispensador-de-rollos-4-en-1-cocina-914074",
+      "status": "published",
+      "filterCategory": "cocina",
+      "name": "Dispensador de Rollos 4 en 1 para Cocina",
+      "category": "Cocina · Organización",
+      "salePriceCop": 91900,
+      "cardDescription": "Organiza en un solo soporte de pared el papel aluminio, vinipel, toallas de papel y especias para tener la cocina más despejada y funcional.",
+      "description": [
+        "Organiza en un solo soporte de pared el papel aluminio, vinipel, toallas de papel y especias para tener la cocina más despejada y funcional."
+      ],
+      "features": [
+        {
+          "label": "",
+          "value": "Diseño multifuncional 4 en 1 para cocina"
+        },
+        {
+          "label": "",
+          "value": "Permite organizar rollos de cocina en un solo lugar"
+        },
+        {
+          "label": "",
+          "value": "Ayuda a liberar espacio en la encimera"
+        }
+      ],
+      "notices": [],
+      "images": [
+        {
+          "src": "img/dropi-preview/dropi-914074.webp",
+          "alt": "Dispensador de rollos 4 en 1 para pared de cocina"
+        }
+      ],
+      "variants": [],
+      "seo": {
+        "title": "Dispensador de Rollos 4 en 1 para Cocina | Casa Clara Colombia",
+        "description": "Organiza en un solo soporte de pared el papel aluminio, vinipel, toallas de papel y especias para tener la cocina más despejada y funcional. Precio: $91.900…"
+      }
+    },
+    {
+      "id": "dropi-2329850",
+      "dropiId": "2329850",
+      "slug": "dispensador-electrico-agua-botellon-usb-2329850",
+      "status": "published",
+      "filterCategory": "cocina",
+      "name": "Dispensador Eléctrico de Agua para Botellón USB",
+      "category": "Cocina · Hogar",
+      "salePriceCop": 60900,
+      "cardDescription": "Sirve agua de tu botellón sin esfuerzo con un solo toque. Su bomba eléctrica recargable por USB es compacta, práctica y fácil de instalar.",
+      "description": [
+        "Sirve agua de tu botellón sin esfuerzo con un solo toque. Su bomba eléctrica recargable por USB es compacta, práctica y fácil de instalar."
+      ],
+      "features": [
+        {
+          "label": "",
+          "value": "Funcionamiento eléctrico con un botón"
+        },
+        {
+          "label": "",
+          "value": "Recargable por USB"
+        },
+        {
+          "label": "",
+          "value": "Diseño compacto para botellón de agua"
+        }
+      ],
+      "notices": [],
+      "images": [
+        {
+          "src": "img/dropi-preview/dropi-2329850.png",
+          "alt": "Dispensador eléctrico de agua recargable por USB para botellón"
+        }
+      ],
+      "variants": [],
+      "seo": {
+        "title": "Dispensador Eléctrico de Agua para Botellón USB | Casa Clara Colombia",
+        "description": "Sirve agua de tu botellón sin esfuerzo con un solo toque. Su bomba eléctrica recargable por USB es compacta, práctica y fácil de instalar. Precio: $60.900 COP."
+      }
+    },
+    {
+      "id": "dropi-1832740",
+      "dropiId": "1832740",
+      "slug": "selladora-al-vacio-alimentos-1832740",
+      "status": "published",
+      "filterCategory": "cocina",
+      "name": "Selladora al Vacío para Alimentos",
+      "category": "Cocina · Conservación",
+      "salePriceCop": 63900,
+      "cardDescription": "Ayuda a conservar por más tiempo tus alimentos y organizar mejor tu nevera y despensa reduciendo el espacio que ocupan las bolsas.",
+      "description": [
+        "Ayuda a conservar por más tiempo tus alimentos y organizar mejor tu nevera y despensa reduciendo el espacio que ocupan las bolsas."
+      ],
+      "features": [
+        {
+          "label": "",
+          "value": "Sellado al vacío para alimentos en cocina"
+        },
+        {
+          "label": "",
+          "value": "Ayuda a ahorrar espacio en nevera y congelador"
+        },
+        {
+          "label": "",
+          "value": "Formato compacto para uso doméstico"
+        }
+      ],
+      "notices": [],
+      "images": [
+        {
+          "src": "img/dropi-preview/dropi-1832740.jpg",
+          "alt": "Selladora al vacío compacta para alimentos en cocina"
+        }
+      ],
+      "variants": [],
+      "seo": {
+        "title": "Selladora al Vacío para Alimentos | Casa Clara Colombia",
+        "description": "Ayuda a conservar por más tiempo tus alimentos y organizar mejor tu nevera y despensa reduciendo el espacio que ocupan las bolsas. Precio: $63.900 COP."
+      }
+    },
+    {
+      "id": "dropi-1909005",
+      "dropiId": "1909005",
+      "slug": "estante-organizador-esquina-bano-1909005",
+      "status": "published",
+      "filterCategory": "bano",
+      "name": "Estante Organizador de Esquina para Baño",
+      "category": "Baño · Organización",
+      "salePriceCop": 69900,
+      "cardDescription": "Aprovecha las esquinas de la ducha o el lavamanos para ordenar jabones, champú y artículos de aseo personal sin ocupar espacio extra.",
+      "description": [
+        "Aprovecha las esquinas de la ducha o el lavamanos para ordenar jabones, champú y artículos de aseo personal sin ocupar espacio extra."
+      ],
+      "features": [
+        {
+          "label": "",
+          "value": "Diseño esquinero que optimiza el espacio en la ducha"
+        },
+        {
+          "label": "",
+          "value": "Ideal para champú, jabones y accesorios de baño"
+        },
+        {
+          "label": "",
+          "value": "Fácil acceso diario"
+        }
+      ],
+      "notices": [],
+      "images": [
+        {
+          "src": "img/dropi-preview/dropi-1909005.png",
+          "alt": "Estante organizador esquinero para baño"
+        }
+      ],
+      "variants": [],
+      "seo": {
+        "title": "Estante Organizador de Esquina para Baño | Casa Clara Colombia",
+        "description": "Aprovecha las esquinas de la ducha o el lavamanos para ordenar jabones, champú y artículos de aseo personal sin ocupar espacio extra. Precio: $69.900 COP."
+      }
+    },
+    {
+      "id": "dropi-956465",
+      "dropiId": "956465",
+      "slug": "tapete-antideslizante-absorbente-bano-956465",
+      "status": "published",
+      "filterCategory": "bano",
+      "name": "Tapete Antideslizante Absorbente para Baño",
+      "category": "Baño · Hogar",
+      "salePriceCop": 54900,
+      "cardDescription": "Mantén el piso del baño más seco y seguro al salir de la ducha con un tapete absorbente de superficie suave y base antideslizante.",
+      "description": [
+        "Mantén el piso del baño más seco y seguro al salir de la ducha con un tapete absorbente de superficie suave y base antideslizante."
+      ],
+      "features": [
+        {
+          "label": "",
+          "value": "Superficie absorbente para salida de ducha"
+        },
+        {
+          "label": "",
+          "value": "Base antideslizante"
+        },
+        {
+          "label": "",
+          "value": "Diseño práctico para baño y hogar"
+        }
+      ],
+      "notices": [],
+      "images": [
+        {
+          "src": "img/dropi-preview/dropi-956465.png",
+          "alt": "Tapete antideslizante absorbente para piso de baño"
+        }
+      ],
+      "variants": [],
+      "seo": {
+        "title": "Tapete Antideslizante Absorbente para Baño | Casa Clara Colombia",
+        "description": "Mantén el piso del baño más seco y seguro al salir de la ducha con un tapete absorbente de superficie suave y base antideslizante. Precio: $54.900 COP."
+      }
+    },
+    {
+      "id": "dropi-2322571",
+      "dropiId": "2322571",
+      "slug": "organizador-de-bano-5-piezas-2322571",
+      "status": "published",
+      "filterCategory": "bano",
+      "name": "Organizador de Baño 5 Piezas",
+      "category": "Baño · Organización",
+      "salePriceCop": 74900,
+      "cardDescription": "Set de cinco piezas pensado para organizar tus artículos de baño de forma coordinada y mantener tus espacios siempre ordenados.",
+      "description": [
+        "Set de cinco piezas pensado para organizar tus artículos de baño de forma coordinada y mantener tus espacios siempre ordenados."
+      ],
+      "features": [
+        {
+          "label": "",
+          "value": "Set de 5 piezas para organización de baño"
+        },
+        {
+          "label": "",
+          "value": "Permite distribuir productos de ducha y lavamanos"
+        },
+        {
+          "label": "",
+          "value": "Ayuda a mantener las superficies despejadas"
+        },
+        {
+          "label": "Contenido del paquete",
+          "value": "Set organizador de 5 piezas según presentación del proveedor"
+        }
+      ],
+      "notices": [],
+      "images": [
+        {
+          "src": "img/dropi-preview/dropi-2322571.jpg",
+          "alt": "Set organizador de baño de 5 piezas"
+        }
+      ],
+      "variants": [],
+      "seo": {
+        "title": "Organizador de Baño 5 Piezas | Casa Clara Colombia",
+        "description": "Set de cinco piezas pensado para organizar tus artículos de baño de forma coordinada y mantener tus espacios siempre ordenados. Precio: $74.900 COP."
+      }
+    },
+    {
+      "id": "dropi-2239504",
+      "dropiId": "2239504",
+      "slug": "cepillo-de-limpieza-inalambrico-9-en-1-2239504",
+      "status": "published",
+      "filterCategory": "limpieza",
+      "name": "Cepillo de Limpieza Inalámbrico 9 en 1",
+      "category": "Limpieza del hogar",
+      "salePriceCop": 82900,
+      "cardDescription": "Facilita la limpieza profunda de pisos, baldosas, baños y cocina con un cepillo eléctrico inalámbrico y accesorios intercambiables para distintas superficies.",
+      "description": [
+        "Facilita la limpieza profunda de pisos, baldosas, baños y cocina con un cepillo eléctrico inalámbrico y accesorios intercambiables para distintas superficies."
+      ],
+      "features": [
+        {
+          "label": "",
+          "value": "Diseño inalámbrico para mayor comodidad"
+        },
+        {
+          "label": "",
+          "value": "Kit 9 en 1 con accesorios para varias superficies"
+        },
+        {
+          "label": "",
+          "value": "Ideal para baños, cocina y pisos"
+        }
+      ],
+      "notices": [],
+      "images": [
+        {
+          "src": "img/dropi-preview/dropi-2239504.jpg",
+          "alt": "Cepillo eléctrico inalámbrico de limpieza 9 en 1 con cabezales"
+        }
+      ],
+      "variants": [],
+      "seo": {
+        "title": "Cepillo de Limpieza Inalámbrico 9 en 1 | Casa Clara Colombia",
+        "description": "Facilita la limpieza profunda de pisos, baldosas, baños y cocina con un cepillo eléctrico inalámbrico y accesorios intercambiables para distintas…"
+      }
+    },
+    {
+      "id": "dropi-2268517",
+      "dropiId": "2268517",
+      "slug": "dispensador-de-jabon-automatico-2268517",
+      "status": "published",
+      "filterCategory": "limpieza",
+      "name": "Dispensador de Jabón Automático",
+      "category": "Limpieza · Baño y Cocina",
+      "salePriceCop": 110900,
+      "cardDescription": "Dosifica jabón líquido de forma higiénica y sin contacto. Ideal para mantener el lavamanos o el fregadero más limpio y ordenado.",
+      "description": [
+        "Dosifica jabón líquido de forma higiénica y sin contacto. Ideal para mantener el lavamanos o el fregadero más limpio y ordenado."
+      ],
+      "features": [
+        {
+          "label": "",
+          "value": "Dispensación automática para mayor higiene"
+        },
+        {
+          "label": "",
+          "value": "Apto para jabón líquido en baño o cocina"
+        },
+        {
+          "label": "",
+          "value": "Diseño moderno que combina con cualquier espacio"
+        }
+      ],
+      "notices": [],
+      "images": [
+        {
+          "src": "img/dropi-preview/dropi-2268517.png",
+          "alt": "Dispensador automático de jabón líquido para baño o cocina"
+        }
+      ],
+      "variants": [],
+      "seo": {
+        "title": "Dispensador de Jabón Automático | Casa Clara Colombia",
+        "description": "Dosifica jabón líquido de forma higiénica y sin contacto. Ideal para mantener el lavamanos o el fregadero más limpio y ordenado. Precio: $110.900 COP."
+      }
+    },
+    {
+      "id": "dropi-2150430",
+      "dropiId": "2150430",
+      "slug": "lampara-magnetica-led-escritorio-2150430",
+      "status": "published",
+      "filterCategory": "tecnologia",
+      "name": "Lámpara Magnética LED de Escritorio",
+      "category": "Tecnología · Iluminación",
+      "salePriceCop": 54900,
+      "cardDescription": "Ilumina tu escritorio, clóset, espejo o cocina con una barra de luz LED de fijación magnética, práctica y fácil de colocar donde la necesites.",
+      "description": [
+        "Ilumina tu escritorio, clóset, espejo o cocina con una barra de luz LED de fijación magnética, práctica y fácil de colocar donde la necesites."
+      ],
+      "features": [
+        {
+          "label": "",
+          "value": "Fijación magnética práctica"
+        },
+        {
+          "label": "",
+          "value": "Iluminación LED para escritorio, lectura o gabinetes"
+        },
+        {
+          "label": "",
+          "value": "Diseño compacto y portátil"
+        }
+      ],
+      "notices": [],
+      "images": [
+        {
+          "src": "img/dropi-preview/dropi-2150430.jpg",
+          "alt": "Lámpara magnética LED para escritorio y espacios del hogar"
+        }
+      ],
+      "variants": [],
+      "seo": {
+        "title": "Lámpara Magnética LED de Escritorio | Casa Clara Colombia",
+        "description": "Ilumina tu escritorio, clóset, espejo o cocina con una barra de luz LED de fijación magnética, práctica y fácil de colocar donde la necesites. Precio:…"
+      }
+    },
+    {
+      "id": "dropi-2345861",
+      "dropiId": "2345861",
+      "slug": "lampara-solar-led-exterior-5-cuerpos-2345861",
+      "status": "published",
+      "filterCategory": "tecnologia",
+      "name": "Lámpara Solar LED Exterior 5 Cuerpos",
+      "category": "Tecnología · Exteriores",
+      "salePriceCop": 80900,
+      "cardDescription": "Ilumina patios, entradas, terrazas y jardines con energía solar gracias a su diseño de cinco cuerpos orientables de fácil instalación.",
+      "description": [
+        "Ilumina patios, entradas, terrazas y jardines con energía solar gracias a su diseño de cinco cuerpos orientables de fácil instalación."
+      ],
+      "features": [
+        {
+          "label": "",
+          "value": "Alimentación con panel solar para exteriores"
+        },
+        {
+          "label": "",
+          "value": "Diseño de 5 cuerpos de iluminación LED"
+        },
+        {
+          "label": "",
+          "value": "Ideal para entradas, terrazas y patios"
+        }
+      ],
+      "notices": [],
+      "images": [
+        {
+          "src": "img/dropi-preview/dropi-2345861.jpg",
+          "alt": "Lámpara solar LED exterior de 5 cuerpos para patio y entrada"
+        }
+      ],
+      "variants": [],
+      "seo": {
+        "title": "Lámpara Solar LED Exterior 5 Cuerpos | Casa Clara Colombia",
+        "description": "Ilumina patios, entradas, terrazas y jardines con energía solar gracias a su diseño de cinco cuerpos orientables de fácil instalación. Precio: $80.900 COP."
+      }
+    },
+    {
+      "id": "dropi-2326152",
+      "dropiId": "2326152",
+      "slug": "zapatero-organizador-con-tapa-2326152",
+      "status": "published",
+      "filterCategory": "hogar",
+      "name": "Zapatero Organizador con Tapa",
+      "category": "Hogar · Organización",
+      "salePriceCop": 75900,
+      "cardDescription": "Protege tu calzado del polvo y mantén tu habitación o entrada ordenada con este zapatero organizador con cubierta frontal.",
+      "description": [
+        "Protege tu calzado del polvo y mantén tu habitación o entrada ordenada con este zapatero organizador con cubierta frontal."
+      ],
+      "features": [
+        {
+          "label": "",
+          "value": "Diseño con tapa para proteger el calzado del polvo"
+        },
+        {
+          "label": "",
+          "value": "Ayuda a mantener despejada la entrada o habitación"
+        },
+        {
+          "label": "",
+          "value": "Fácil de ubicar en distintos espacios del hogar"
+        }
+      ],
+      "notices": [],
+      "images": [
+        {
+          "src": "img/dropi-preview/dropi-2326152.png",
+          "alt": "Zapatero organizador con tapa protectora para calzado"
+        }
+      ],
+      "variants": [],
+      "seo": {
+        "title": "Zapatero Organizador con Tapa | Casa Clara Colombia",
+        "description": "Protege tu calzado del polvo y mantén tu habitación o entrada ordenada con este zapatero organizador con cubierta frontal. Precio: $75.900 COP."
+      }
     }
   ]
 }

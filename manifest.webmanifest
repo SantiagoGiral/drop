@@ -1,0 +1,24 @@
+{
+  "name": "Casa Clara — Organización para tu hogar",
+  "short_name": "Casa Clara",
+  "description": "Catálogo de productos prácticos para organizar cocina, baño, limpieza, tecnología y hogar en Colombia.",
+  "lang": "es-CO",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf7f1",
+  "theme_color": "#bd5942",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "img/logo-casa-clara-mark.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

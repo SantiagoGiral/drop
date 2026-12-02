@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" role="img" aria-label="Casa Clara">
+  <defs>
+    <linearGradient id="cc-mark-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c9654d"/>
+      <stop offset="100%" stop-color="#9f4432"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#cc-mark-bg)"/>
+  <path d="M15 31.5L32 17.5L49 31.5" fill="none" stroke="#faf7f1" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21 29.5V45.5C21 46.6 21.9 47.5 23 47.5H41C42.1 47.5 43 46.6 43 45.5V29.5" fill="none" stroke="#faf7f1" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27.5 47.5V38.5C27.5 36 29.5 34 32 34C34.5 34 36.5 36 36.5 38.5V47.5" fill="none" stroke="#f3e4db" stroke-width="3" stroke-linecap="round"/>
+  <path d="M32 23.2L33.1 26L35.8 27L33.1 28L32 30.8L30.9 28L28.2 27L30.9 26Z" fill="#f3e4db"/>
+  <text x="76" y="34" fill="#2f3430" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="-0.6">casa clara</text>
+  <text x="77" y="50" fill="#79776f" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2">HOGAR EN ORDEN</text>
+</svg>

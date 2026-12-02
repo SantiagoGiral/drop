@@ -132,8 +132,9 @@ assert.ok(!sitemap.includes('set-utensilios'), 'set no agregado');
 assert.ok(homepage.includes('img/logo-casa-clara-mark.png'), 'la portada integra el logo oficial de Casa Clara');
 assert.ok(homepage.includes('"@type":"Organization"') && homepage.includes('"@type":"WebSite"') && homepage.includes('"@type":"ItemList"') && homepage.includes('"@type":"FAQPage"'), 'la portada incluye datos estructurados completos para Google');
 assert.ok(homepage.includes('data-catalog-search') && homepage.includes('data-catalog-sort'), 'la portada incluye buscador y selector de ordenamiento');
-assert.match(homepage, /js\/main\.js\?v=20261202-1/, 'la portada carga la versión actualizada del JavaScript');
-assert.match(homepage, /js\/config\.js\?v=20261202-1/, 'la portada carga la versión actualizada de config.js');
+assert.match(homepage, /js\/main\.js\?v=20261202-2/, 'la portada carga la versión actualizada del JavaScript');
+assert.match(homepage, /js\/config\.js\?v=20261202-2/, 'la portada carga la versión actualizada de config.js');
+assert.ok(homepage.includes('data-offers-slider') && homepage.includes('class="spaces-grid"'), 'la portada incluye el carrusel de ofertas destacadas y explorador de espacios');
 
 const gridCss = fs.readFileSync(path.join(root, 'css/styles.css'), 'utf8');
 const draftCss = fs.readFileSync(path.join(root, 'css/draft-catalog.css'), 'utf8');

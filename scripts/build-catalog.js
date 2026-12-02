@@ -455,6 +455,80 @@ function renderDraftProduct(template, product, images, options = {}) {
   });
 }
 
+function renderOfferSlides(allProducts, root = ROOT) {
+  const curated = [
+    { id: '1899391', badge: 'Destacado · Cocina', accent: 'terracotta' },
+    { id: '2249824', badge: 'Nuevo · Cocina', accent: 'terracotta' },
+    { id: '2367435', badge: 'Set completo · Baño', accent: 'sage' },
+    { id: '2239504', badge: 'Práctico · Limpieza', accent: 'amber' },
+    { id: '2214563', badge: 'Premium · Tecnología', accent: 'ink' },
+    { id: '2272811', badge: 'Combo · Hogar', accent: 'terracotta' },
+    { id: '914074',  badge: 'Multifunción · Cocina', accent: 'terracotta' },
+    { id: '2268517', badge: 'Sin contacto · Limpieza', accent: 'sage' },
+    { id: '1684062', badge: 'Ambiente · Tecnología', accent: 'ink' },
+    { id: '2326152', badge: 'Orden · Hogar', accent: 'amber' }
+  ];
+  const byDropi = new Map(allProducts.map((p) => [String(p.dropiId), p]));
+  const picks = curated
+    .map((c) => ({ ...c, product: byDropi.get(c.id) }))
+    .filter((c) => c.product);
+  const finalPicks = picks.length ? picks : allProducts.slice(0, 8).map((p) => ({
+    badge: `Destacado · ${FILTER_CATEGORY_LABELS[filterCategory(p)]}`,
+    accent: 'terracotta',
+    product: p
+  }));
+
+  return finalPicks.map(({ product: p, badge, accent }, idx) => {
+    const img = primaryProductImage(p, root);
+    const price = heroPrice(p);
+    const media = img
+      ? `<img src="${attr(img.src)}" alt="${attr(img.alt)}"${imageDimensionAttrs(img.src, root)} loading="lazy" decoding="async" data-image-fallback>`
+      : `<div class="image-pending" role="img" aria-label="Fotografía pendiente"><span>Sin foto</span></div>`;
+    return `          <article class="offer-slide-card offer-accent-${attr(accent)}" data-offer-slide style="--stagger:${idx}">
+            <a class="offer-slide-media" href="productos/${attr(p.slug)}.html" aria-label="Ver detalles de ${attr(p.name)}">
+              <span class="offer-badge"><span class="offer-badge-dot" aria-hidden="true"></span>${esc(badge)}</span>
+              ${media}
+            </a>
+            <div class="offer-slide-body">
+              <h3><a href="productos/${attr(p.slug)}.html">${esc(p.name)}</a></h3>
+              <p class="offer-slide-desc">${esc(p.cardDescription || '')}</p>
+              <div class="offer-slide-footer">
+                <div class="offer-slide-price"><span>Precio</span><strong>${esc(price.value)}</strong></div>
+                <a class="offer-slide-cta" href="productos/${attr(p.slug)}.html">Ver oferta <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>`;
+  }).join('\n');
+}
+
+function renderSpaceCards(allProducts, categoryCounts, root = ROOT) {
+  const spaces = [
+    { slug: 'cocina', title: 'Cocina', subtitle: 'Escurridores, soportes y orden en encimera', pickId: '924885' },
+    { slug: 'bano', title: 'Baño', subtitle: 'Estantes, kits y accesorios para tu ducha', pickId: '1976352' },
+    { slug: 'limpieza', title: 'Limpieza', subtitle: 'Cepillos eléctricos y dispensadores prácticos', pickId: '2239504' },
+    { slug: 'tecnologia', title: 'Tecnología', subtitle: 'Lámparas LED, audio e iluminación inteligente', pickId: '2214563' },
+    { slug: 'hogar', title: 'Hogar', subtitle: 'Zapateros, cestos, clósets y organización', pickId: '1829387' }
+  ];
+  const byDropi = new Map(allProducts.map((p) => [String(p.dropiId), p]));
+  return spaces.map((space, idx) => {
+    const sample = byDropi.get(space.pickId) || allProducts.find((p) => filterCategory(p) === space.slug);
+    const img = sample ? primaryProductImage(sample, root) : null;
+    const count = categoryCounts[space.slug] || 0;
+    const media = img
+      ? `<img src="${attr(img.src)}" alt="${attr(space.title + ' — ' + sample.name)}"${imageDimensionAttrs(img.src, root)} loading="lazy" decoding="async" data-image-fallback>`
+      : '';
+    return `        <a class="space-card reveal-on-scroll" href="#productos" data-footer-category="${attr(space.slug)}" style="--stagger:${idx}">
+          <div class="space-card-media">${media}</div>
+          <div class="space-card-body">
+            <span class="space-card-count">${count} productos</span>
+            <h3>${esc(space.title)}</h3>
+            <p>${esc(space.subtitle)}</p>
+            <span class="space-card-link">Explorar <span aria-hidden="true">→</span></span>
+          </div>
+        </a>`;
+  }).join('\n');
+}
+
 function buildOutputs(root = ROOT) {
   const data = JSON.parse(fs.readFileSync(path.join(root, 'catalog/products.json'), 'utf8'));
   validate(data.products);
@@ -474,11 +548,15 @@ function buildOutputs(root = ROOT) {
   for (const p of allCatalogProducts) categoryCounts[filterCategory(p)] = (categoryCounts[filterCategory(p)] || 0) + 1;
 
   const heroSlides = allCatalogProducts.map((p, idx) => renderHeroSlide(p, idx, root)).join('\n');
+  const offerSlides = renderOfferSlides(allCatalogProducts, root);
+  const spaceCards = renderSpaceCards(allCatalogProducts, categoryCounts, root);
   const homeSchema = buildHomeSchema(allCatalogProducts, root);
   const homeReplacements = {
     '{{HOME_SCHEMA}}': homeSchema,
     '{{PRODUCT_CARDS}}': cards,
     '{{HERO_SLIDES}}': heroSlides,
+    '{{OFFER_SLIDES}}': offerSlides,
+    '{{SPACE_CARDS}}': spaceCards,
     '{{HERO_TOTAL}}': String(allCatalogProducts.length),
     '{{COUNT_ALL}}': String(categoryCounts.all),
     '{{COUNT_COCINA}}': String(categoryCounts.cocina),

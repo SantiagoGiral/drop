@@ -6,6 +6,135 @@
     year.textContent = new Date().getFullYear();
   }
 
+  const prefersReducedMotion = Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
+
+  // Reading / scroll progress bar along header
+  const scrollProgressBar = document.querySelector("[data-scroll-progress]");
+  if (scrollProgressBar) {
+    let ticking = false;
+    const updateScrollProgress = () => {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
+      scrollProgressBar.style.transform = `scaleX(${ratio})`;
+      ticking = false;
+    };
+    window.addEventListener("scroll", () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateScrollProgress);
+      }
+    }, { passive: true });
+    updateScrollProgress();
+  }
+
+  // Smooth scroll-reveal animations
+  if (!prefersReducedMotion && "IntersectionObserver" in window) {
+    const revealTargets = [
+      ...document.querySelectorAll(".reveal-on-scroll, .catalog-card, .step-card, .faq-item, .related-card")
+    ];
+    if (revealTargets.length) {
+      document.documentElement.classList.add("has-reveal");
+      revealTargets.forEach((el, idx) => {
+        el.classList.add("reveal-on-scroll");
+        if (!el.style.getPropertyValue("--stagger")) {
+          el.style.setProperty("--stagger", String(idx % 6));
+        }
+      });
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: "0px 0px -24px 0px" });
+      revealTargets.forEach((el) => observer.observe(el));
+    }
+  }
+
+  // Featured Offers horizontal slider
+  const offersViewport = document.querySelector("[data-offers-slider]");
+  if (offersViewport) {
+    const slides = [...offersViewport.querySelectorAll("[data-offer-slide]")];
+    const prevBtn = document.querySelector("[data-offers-prev]");
+    const nextBtn = document.querySelector("[data-offers-next]");
+    const dotsWrap = document.querySelector("[data-offers-dots]");
+    if (slides.length) {
+      let autoTimer = null;
+      let paused = prefersReducedMotion;
+
+      const stepWidth = () => {
+        const first = slides[0];
+        if (!first) return 320;
+        const style = window.getComputedStyle(first.parentElement);
+        const gap = parseFloat(style.columnGap || style.gap || "20") || 20;
+        return first.getBoundingClientRect().width + gap;
+      };
+
+      const currentSlideIndex = () => {
+        const w = stepWidth();
+        return w > 0 ? Math.min(slides.length - 1, Math.max(0, Math.round(offersViewport.scrollLeft / w))) : 0;
+      };
+
+      const dots = [];
+      if (dotsWrap) {
+        dotsWrap.innerHTML = "";
+        slides.forEach((_, idx) => {
+          const dot = document.createElement("button");
+          dot.type = "button";
+          dot.className = "offers-dot" + (idx === 0 ? " is-active" : "");
+          dot.setAttribute("aria-label", `Ir a oferta destacada ${idx + 1}`);
+          dot.addEventListener("click", () => {
+            offersViewport.scrollTo({ left: idx * stepWidth(), behavior: "smooth" });
+          });
+          dotsWrap.appendChild(dot);
+          dots.push(dot);
+        });
+      }
+
+      const syncDots = () => {
+        const activeIdx = currentSlideIndex();
+        dots.forEach((dot, idx) => dot.classList.toggle("is-active", idx === activeIdx));
+      };
+
+      const scrollByCard = (dir) => {
+        const maxScroll = offersViewport.scrollWidth - offersViewport.clientWidth;
+        if (dir > 0 && offersViewport.scrollLeft >= maxScroll - 8) {
+          offersViewport.scrollTo({ left: 0, behavior: "smooth" });
+        } else if (dir < 0 && offersViewport.scrollLeft <= 8) {
+          offersViewport.scrollTo({ left: maxScroll, behavior: "smooth" });
+        } else {
+          offersViewport.scrollBy({ left: dir * stepWidth(), behavior: "smooth" });
+        }
+      };
+
+      const stopAuto = () => { if (autoTimer) clearInterval(autoTimer); autoTimer = null; };
+      const startAuto = () => {
+        stopAuto();
+        if (!paused && !document.hidden) {
+          autoTimer = setInterval(() => scrollByCard(1), 4800);
+        }
+      };
+
+      prevBtn?.addEventListener("click", () => { scrollByCard(-1); startAuto(); });
+      nextBtn?.addEventListener("click", () => { scrollByCard(1); startAuto(); });
+      offersViewport.addEventListener("scroll", syncDots, { passive: true });
+      offersViewport.addEventListener("mouseenter", () => { paused = true; stopAuto(); });
+      offersViewport.addEventListener("mouseleave", () => { paused = prefersReducedMotion; startAuto(); });
+      offersViewport.addEventListener("touchstart", () => { paused = true; stopAuto(); }, { passive: true });
+      offersViewport.addEventListener("focusin", () => { paused = true; stopAuto(); });
+      offersViewport.addEventListener("focusout", (e) => {
+        if (!offersViewport.contains(e.relatedTarget)) { paused = prefersReducedMotion; startAuto(); }
+      });
+      offersViewport.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft") scrollByCard(-1);
+        if (e.key === "ArrowRight") scrollByCard(1);
+      });
+      document.addEventListener("visibilitychange", startAuto);
+      startAuto();
+    }
+  }
+
   // General WhatsApp links (header, footer, floating CTA)
   if (number) {
     document.querySelectorAll("[data-whatsapp-general]").forEach((link) => {
@@ -148,6 +277,7 @@
     const title = caption?.querySelector('[data-hero-title]');
     const priceLabel = caption?.querySelector('[data-hero-price-label]');
     const price = caption?.querySelector('[data-hero-price]');
+    const progressFill = caption?.querySelector("[data-hero-progress]");
     const productLink = heroCarousel.querySelector("[data-hero-product-link]");
 
     if (slides.length) {
@@ -157,6 +287,13 @@
       let focusPaused = false;
       let timer = null;
       let touchStartX = null;
+
+      const restartProgress = () => {
+        if (!progressFill || prefersReducedMotion) return;
+        progressFill.classList.remove("is-running");
+        void progressFill.offsetWidth;
+        if (!userPaused) progressFill.classList.add("is-running");
+      };
 
       const render = (index) => {
         current = (index + slides.length) % slides.length;
@@ -174,11 +311,16 @@
         if (productLink && active.dataset.heroProductId) {
           productLink.href = `#product-${active.dataset.heroProductId}`;
         }
+        restartProgress();
       };
 
-      const stop = () => { if (timer) clearInterval(timer); timer = null; };
+      const syncPausedState = () => {
+        heroCarousel.classList.toggle("is-paused", userPaused || pointerPaused || focusPaused || document.hidden);
+      };
+      const stop = () => { if (timer) clearInterval(timer); timer = null; syncPausedState(); };
       const start = () => {
         stop();
+        syncPausedState();
         if (!userPaused && !pointerPaused && !focusPaused && slides.length > 1 && !document.hidden) {
           timer = setInterval(() => render(current + 1), 6000);
         }
@@ -282,8 +424,12 @@
 
     const showImage = (index) => {
       current = (index + images.length) % images.length;
-      mainImage.src = images[current];
-      mainImage.alt = `${imageDescription}, vista ${current + 1}`;
+      mainImage.classList.add("is-switching");
+      window.setTimeout(() => {
+        mainImage.src = images[current];
+        mainImage.alt = `${imageDescription}, vista ${current + 1}`;
+        mainImage.classList.remove("is-switching");
+      }, 110);
       thumbnails.forEach((thumbnail, thumbnailIndex) => {
         const active = thumbnailIndex === current;
         thumbnail.classList.toggle("is-active", active);

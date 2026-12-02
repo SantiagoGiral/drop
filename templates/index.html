@@ -21,9 +21,9 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="preload" as="image" href="img/optimized/imagenDrop1.webp">
   {{HOME_SCHEMA}}
-  <link rel="stylesheet" href="css/styles.css?v=20261202-1">
-  <link rel="stylesheet" href="css/hero-carousel.css?v=20261202-1">
-  <link rel="stylesheet" href="css/draft-catalog.css?v=20261202-1">
+  <link rel="stylesheet" href="css/styles.css?v=20261202-2">
+  <link rel="stylesheet" href="css/hero-carousel.css?v=20261202-2">
+  <link rel="stylesheet" href="css/draft-catalog.css?v=20261202-2">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CO">
   <meta property="og:site_name" content="Casa Clara">
@@ -38,11 +38,33 @@
   <meta name="twitter:title" content="Casa Clara | Organizadores y Productos para el Hogar en Colombia">
   <meta name="twitter:description" content="Catálogo curado de organizadores para cocina, baño, limpieza y hogar en Colombia. Consulta directa por WhatsApp.">
   <meta name="twitter:image" content="https://casaclara.com.co/img/og-casa-clara.jpg">
-  <script src="js/config.js?v=20261202-1" defer></script>
-  <script src="js/main.js?v=20261202-1" defer></script>
+  <script src="js/config.js?v=20261202-2" defer></script>
+  <script src="js/main.js?v=20261202-2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#productos">Ir al catálogo</a>
+  <div class="announcement-bar" aria-label="Destacados Casa Clara">
+    <div class="announcement-track">
+      <span>✦ Catálogo Casa Clara Colombia</span>
+      <span>•</span>
+      <span>{{HERO_TOTAL}} productos seleccionados para tu hogar</span>
+      <span>•</span>
+      <span>Precios claros en COP</span>
+      <span>•</span>
+      <span>Consulta directa y rápida por WhatsApp</span>
+      <span>•</span>
+      <span>Cocina · Baño · Limpieza · Tecnología · Hogar</span>
+      <span>✦ Catálogo Casa Clara Colombia</span>
+      <span>•</span>
+      <span>{{HERO_TOTAL}} productos seleccionados para tu hogar</span>
+      <span>•</span>
+      <span>Precios claros en COP</span>
+      <span>•</span>
+      <span>Consulta directa y rápida por WhatsApp</span>
+      <span>•</span>
+      <span>Cocina · Baño · Limpieza · Tecnología · Hogar</span>
+    </div>
+  </div>
   <div class="site-header-wrap">
     <header class="site-header">
       <a class="brand" href="#inicio" aria-label="Casa Clara, inicio">
@@ -53,12 +75,14 @@
         </span>
       </a>
       <nav class="site-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="#destacados">Ofertas destacadas</a>
         <a class="nav-link" href="#productos">Catálogo</a>
         <a class="nav-link" href="#como-pedir">Cómo pedir</a>
         <a class="nav-link" href="#preguntas">Preguntas</a>
         <a class="header-cta" href="#productos" data-whatsapp-general="Hola, quiero consultar sobre los productos del catálogo de Casa Clara.">WhatsApp <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
+    <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress-bar" data-scroll-progress></span></div>
   </div>
 
   <main id="inicio">
@@ -86,7 +110,36 @@
           <button type="button" data-hero-next aria-label="Producto siguiente">&#8594;</button>
           <button type="button" data-hero-toggle aria-label="Pausar rotaci&oacute;n" aria-pressed="false">&#10074;&#10074;</button>
         </div>
-        <div class="hero-product-caption"><p data-hero-category>Cocina</p><div class="hero-caption-main"><div class="hero-caption-copy"><h2 data-hero-title>Escurridor de platos met&aacute;lico</h2><p class="hero-product-price"><span data-hero-price-label>Precio</span> <strong data-hero-price>$59.900 COP</strong></p></div><a href="#product-escurridor-platos" data-hero-product-link>Ver producto <span aria-hidden="true">&#8599;</span></a></div></div>
+        <div class="hero-product-caption"><p data-hero-category>Cocina</p><div class="hero-caption-main"><div class="hero-caption-copy"><h2 data-hero-title>Escurridor de platos met&aacute;lico</h2><p class="hero-product-price"><span data-hero-price-label>Precio</span> <strong data-hero-price>$59.900 COP</strong></p></div><a href="#product-escurridor-platos" data-hero-product-link>Ver producto <span aria-hidden="true">&#8599;</span></a></div><div class="hero-progress" aria-hidden="true"><span class="hero-progress-fill" data-hero-progress></span></div></div>
+      </div>
+    </section>
+
+    <section class="offers-section" id="destacados" aria-labelledby="offers-title">
+      <div class="offers-header">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> SELECCIÓN DESTACADA</p>
+          <h2 id="offers-title">Ofertas destacadas para tu hogar</h2>
+        </div>
+        <div class="offers-nav" aria-label="Controles del carrusel de ofertas">
+          <button type="button" class="offers-arrow" data-offers-prev aria-label="Ofertas anteriores">&#8592;</button>
+          <button type="button" class="offers-arrow" data-offers-next aria-label="Siguientes ofertas">&#8594;</button>
+        </div>
+      </div>
+      <div class="offers-viewport" data-offers-slider tabindex="0" aria-roledescription="carrusel" aria-label="Carrusel de ofertas destacadas">
+        <div class="offers-track" data-offers-track>
+          {{OFFER_SLIDES}}
+        </div>
+      </div>
+      <div class="offers-dots" data-offers-dots aria-label="Indicadores de diapositivas"></div>
+    </section>
+
+    <section class="spaces-section" aria-labelledby="spaces-title">
+      <div class="section-heading">
+        <p class="eyebrow">EXPLORA POR ESPACIO</p>
+        <h2 id="spaces-title">Elige el ambiente que quieres transformar</h2>
+      </div>
+      <div class="spaces-grid">
+        {{SPACE_CARDS}}
       </div>
     </section>
 

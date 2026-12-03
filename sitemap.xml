@@ -390,7 +390,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1450422.webp</image:loc>
-      <image:title>Molde Combo Air Fryer Papel+silicona</image:title>
+      <image:title>Combo Moldes Air Fryer Papel y Silicona</image:title>
     </image:image>
   </url>
   <url>
@@ -408,7 +408,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1475924.webp</image:loc>
-      <image:title>Bandeja de Almacenamiento de Huevos Tip</image:title>
+      <image:title>Bandeja Organizadora de Huevos para Nevera</image:title>
     </image:image>
   </url>
   <url>
@@ -417,7 +417,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-863861.webp</image:loc>
-      <image:title>Individuales X 4 Und Plateado</image:title>
+      <image:title>Set de 4 Individuales Plateados para Mesa</image:title>
     </image:image>
   </url>
   <url>
@@ -435,7 +435,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2250675.webp</image:loc>
-      <image:title>Cubiertos 24 Pcs Plateado</image:title>
+      <image:title>Set de Cubiertos 24 Piezas Plateado</image:title>
     </image:image>
   </url>
   <url>
@@ -502,39 +502,12 @@
     </image:image>
   </url>
   <url>
-    <loc>https://casaclara.com.co/productos/maleta-termo-m10-fd68-1741286.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1741286.webp</image:loc>
-      <image:title>Maleta + Termo + M10 + Fd68</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://casaclara.com.co/productos/escurridor-plegable-para-alimentos-2194278.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2194278.webp</image:loc>
       <image:title>Escurridor Plegable para Alimentos</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://casaclara.com.co/productos/dispensador-de-agua-electrico-recargable-2178226.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2178226.webp</image:loc>
-      <image:title>Dispensador de Agua Eléctrico Recargable</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://casaclara.com.co/productos/tetera-electrica-hervidor-calentador-1879867.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1879867.webp</image:loc>
-      <image:title>Tetera Eléctrica Hervidor Calentador</image:title>
     </image:image>
   </url>
   <url>
@@ -552,7 +525,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2265152.webp</image:loc>
-      <image:title>Licuadora Portátil Recargable 380 Ml</image:title>
+      <image:title>Licuadora Portátil Recargable 380 ml</image:title>
     </image:image>
   </url>
   <url>
@@ -561,7 +534,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2349904.webp</image:loc>
-      <image:title>Freidora de Aire, Capacidad de 10L</image:title>
+      <image:title>Freidora de Aire Capacidad 10L</image:title>
     </image:image>
   </url>
   <url>
@@ -579,16 +552,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2305138.webp</image:loc>
-      <image:title>Almohada de Lujo Color Negro 50 70</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://casaclara.com.co/productos/zapatero-6-niveles-plegable-2188442.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2188442.webp</image:loc>
-      <image:title>Zapatero 6 Niveles Plegable</image:title>
+      <image:title>Almohada de Lujo Color Negro 50 × 70 cm</image:title>
     </image:image>
   </url>
   <url>
@@ -607,15 +571,6 @@
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1450138.webp</image:loc>
       <image:title>Tendedero Ropa Retráctil</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://casaclara.com.co/productos/cesto-de-ropa-sucia-3-compartimentos-1904898.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1904898.webp</image:loc>
-      <image:title>Cesto de Ropa Sucia 3 Compartimentos</image:title>
     </image:image>
   </url>
   <url>
@@ -651,7 +606,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-786598.webp</image:loc>
-      <image:title>Bandejas Organizadora de Cajones de Escr</image:title>
+      <image:title>Bandeja Organizadora de Cajones de Escritorio</image:title>
     </image:image>
   </url>
   <url>
@@ -736,15 +691,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://casaclara.com.co/productos/lampara-mesa-led-3-temperaturas-luz-mani-2284924.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2284924.webp</image:loc>
-      <image:title>Lámpara Mesa LED 3 Temperaturas Luz Mani</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://casaclara.com.co/productos/camara-de-seguridad-imou-ranger-2-5mp-2188932.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -790,15 +736,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://casaclara.com.co/productos/microfono-f11-2-2125620.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2125620.webp</image:loc>
-      <image:title>Micrófono F11-2</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://casaclara.com.co/productos/lampara-solar-19-leds-kj-45-2118201.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -831,7 +768,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1331610.webp</image:loc>
-      <image:title>Lámparas Nube Tulipanes A2503-290</image:title>
+      <image:title>Lámpara Decorativa Nube con Tulipanes LED</image:title>
     </image:image>
   </url>
   <url>
@@ -885,7 +822,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2281299.webp</image:loc>
-      <image:title>Lámpara Pared LED Magnética Recargable C</image:title>
+      <image:title>Lámpara de Pared LED Magnética Recargable</image:title>
     </image:image>
   </url>
   <url>
@@ -948,7 +885,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1184641.webp</image:loc>
-      <image:title>Linterna Multifuncional Recargable-usb</image:title>
+      <image:title>Linterna Multifuncional Recargable USB</image:title>
     </image:image>
   </url>
   <url>
@@ -997,21 +934,12 @@
     </image:image>
   </url>
   <url>
-    <loc>https://casaclara.com.co/productos/mini-camara-espia-a9-shadow-2056324.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2056324.webp</image:loc>
-      <image:title>Mini Cámara Espía A9 Shadow</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://casaclara.com.co/productos/hidrolavadora-inalambrica-dos-baterias-1470105.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1470105.webp</image:loc>
-      <image:title>Hidrolavadora Inalámbrica Dos Baterias</image:title>
+      <image:title>Hidrolavadora Inalámbrica con Dos Baterías</image:title>
     </image:image>
   </url>
   <url>
@@ -1030,15 +958,6 @@
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-317097.webp</image:loc>
       <image:title>Cinta Pega Todo Doble Faz</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://casaclara.com.co/productos/cactus-bailarin-1213364.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1213364.webp</image:loc>
-      <image:title>Cactus Bailarín</image:title>
     </image:image>
   </url>
   <url>
@@ -1078,21 +997,12 @@
     </image:image>
   </url>
   <url>
-    <loc>https://casaclara.com.co/productos/fuente-de-agua-para-mascotas-1034609.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1034609.webp</image:loc>
-      <image:title>Fuente de Agua para Mascotas</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://casaclara.com.co/productos/cama-nido-mascota-perro-gato-felpa-44-cm-2316893.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2316893.webp</image:loc>
-      <image:title>Cama Nido Mascota Perro Gato Felpa 44 Cm</image:title>
+      <image:title>Cama Nido de Felpa para Perro o Gato 44 cm</image:title>
     </image:image>
   </url>
   <url>
@@ -1101,7 +1011,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-303457.webp</image:loc>
-      <image:title>Bebedero Portátil Automático 380 Ml</image:title>
+      <image:title>Bebedero Portátil Automático para Mascotas 380 ml</image:title>
     </image:image>
   </url>
   <url>
@@ -1128,25 +1038,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-120710.webp</image:loc>
-      <image:title>Cepillo Peine Limpieza Automática Mascot</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://casaclara.com.co/productos/cepillo-para-mascotas-1151305.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1151305.webp</image:loc>
-      <image:title>Cepillo para Mascotas</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://casaclara.com.co/productos/cama-dona-talla-s-para-mascotas-1042777.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1042777.webp</image:loc>
-      <image:title>Cama Dona Talla S para Mascotas</image:title>
+      <image:title>Cepillo Peine Autolimpiable para Mascotas</image:title>
     </image:image>
   </url>
   <url>
@@ -1186,15 +1078,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://casaclara.com.co/productos/cepillo-de-limpieza-electrico-5-en-1-2082542.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2082542.webp</image:loc>
-      <image:title>Cepillo de Limpieza Eléctrico 5 en 1</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://casaclara.com.co/productos/bola-quita-pelos-1847983.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1222,39 +1105,12 @@
     </image:image>
   </url>
   <url>
-    <loc>https://casaclara.com.co/productos/robot-aspirador-automatico-1907728.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1907728.webp</image:loc>
-      <image:title>Robot Aspirador Automático</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://casaclara.com.co/productos/sopladora-y-aspiradora-2-en-1-2-baterias-2127137.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2127137.webp</image:loc>
-      <image:title>Sopladora y Aspiradora 2 en 1,2 Baterias</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://casaclara.com.co/productos/kit-aguacate-limpieza-profunda-2327726.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2327726.webp</image:loc>
-      <image:title>Kit Aguacate Limpieza Profunda</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://casaclara.com.co/productos/estante-esquinero-de-bano-2217947.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2217947.webp</image:loc>
-      <image:title>Estante Esquinero de Baño</image:title>
+      <image:title>Sopladora y Aspiradora 2 en 1 con 2 Baterías</image:title>
     </image:image>
   </url>
   <url>
@@ -1273,15 +1129,6 @@
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2142479.webp</image:loc>
       <image:title>Estante Organizador Baño</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://casaclara.com.co/productos/organizador-de-bano-3-niveles-2039013.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2039013.webp</image:loc>
-      <image:title>Organizador de Baño 3 Niveles</image:title>
     </image:image>
   </url>
   <url>
@@ -1339,21 +1186,174 @@
     </image:image>
   </url>
   <url>
-    <loc>https://casaclara.com.co/productos/irrigador-oral-agua-1842454.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1842454.webp</image:loc>
-      <image:title>Irrigador Oral Agua</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://casaclara.com.co/productos/irrigador-oral-portable-usb-limpieza-642389.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-642389.webp</image:loc>
       <image:title>Irrigador Oral Portable USB Limpieza</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/estante-para-cocina-1-nivel-1945376.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-1945376.webp</image:loc>
+      <image:title>Estante para Cocina 1 Nivel</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/lonchera-electrica-portatil-2273138.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2273138.webp</image:loc>
+      <image:title>Lonchera Eléctrica Portátil</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/almohada-cervical-2355575.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2355575.webp</image:loc>
+      <image:title>Almohada Cervical</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/difusor-de-varitas-aires-del-monte-tai-2357946.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2357946.webp</image:loc>
+      <image:title>Difusor de Varitas Aires del Monte Tai</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/organizador-loza-3-niveles-2319088.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2319088.webp</image:loc>
+      <image:title>Organizador de Loza 3 Niveles</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/multifuncional-para-cocina-5en1-2189179.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2189179.webp</image:loc>
+      <image:title>Multifuncional para Cocina 5 en 1</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/sarten-4-puestos-2291044.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2291044.webp</image:loc>
+      <image:title>Sartén 4 Puestos</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/lampara-decorativa-de-vidrio-yd01-2284359.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2284359.webp</image:loc>
+      <image:title>Lámpara Decorativa de Vidrio</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/molino-de-cafe-manual-2302957.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2302957.webp</image:loc>
+      <image:title>Molino de Café Manual</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/proyector-de-galaxias-12-en-1-2310287.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2310287.webp</image:loc>
+      <image:title>Proyector de Galaxias 12 en 1</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/closet-lujo-3-cuerpos-con-tapa-acrilico-2051756.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2051756.webp</image:loc>
+      <image:title>Clóset de Lujo 3 Cuerpos con Tapa Acrílico</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/organizador-giratorio-de-condimentos-2078151.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2078151.webp</image:loc>
+      <image:title>Organizador Giratorio de Condimentos</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/kit-utensilios-cocina-19-piezas-2289571.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2289571.webp</image:loc>
+      <image:title>Set Utensilios Cocina 19 Piezas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/picatodo-2-en-1-sokany-2-litros-2057626.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2057626.webp</image:loc>
+      <image:title>Picatodo 2 en 1 Sokany 2 Litros</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/triturador-de-verduras-con-almacenamient-286325.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-286325.webp</image:loc>
+      <image:title>Triturador de Verduras con Almacenamiento</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/taza-mezcladora-digital-recargable-2236222.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2236222.webp</image:loc>
+      <image:title>Taza Mezcladora Digital Recargable</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/organizador-adhesivo-premium-set-x5-2080071.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2080071.webp</image:loc>
+      <image:title>Organizador Adhesivo Premium Set x5</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casaclara.com.co/productos/masajeador-de-mano-recargable-2179507.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casaclara.com.co/img/optimized/dropi-preview/dropi-2179507.webp</image:loc>
+      <image:title>Masajeador de Mano Recargable</image:title>
     </image:image>
   </url>
 </urlset>

@@ -473,7 +473,7 @@ function renderOfferSlides(allProducts, root = ROOT) {
     { id: '1899391', badge: 'Destacado · Cocina', accent: 'terracotta' },
     { id: '1871681', badge: 'Top · Tecnología', accent: 'ink' },
     { id: '2340368', badge: 'Combo · Herramientas', accent: 'amber' },
-    { id: '1034609', badge: 'Favorito · Mascotas', accent: 'sage' },
+    { id: '2311066', badge: 'Favorito · Mascotas', accent: 'sage' },
     { id: '2367435', badge: 'Set completo · Baño', accent: 'sage' },
     { id: '2239504', badge: 'Práctico · Limpieza', accent: 'amber' },
     { id: '2214563', badge: 'Premium · Tecnología', accent: 'ink' },
@@ -526,7 +526,7 @@ function renderSpaceCards(allProducts, categoryCounts, root = ROOT) {
     { slug: 'limpieza', title: 'Limpieza', subtitle: 'Aspiradoras, cepillos eléctricos y dispensadores', pickId: '2239504' },
     { slug: 'tecnologia', title: 'Tecnología', subtitle: 'Proyectores, cámaras, lámparas LED y audio', pickId: '1871681' },
     { slug: 'hogar', title: 'Hogar', subtitle: 'Zapateros, cestos, clósets y organización diaria', pickId: '1829387' },
-    { slug: 'mascotas', title: 'Mascotas', subtitle: 'Fuentes de agua, camas, cepillos y bebederos', pickId: '1034609' },
+    { slug: 'mascotas', title: 'Mascotas', subtitle: 'Fuentes de agua, camas, cepillos y bebederos', pickId: '2311066' },
     { slug: 'bienestar', title: 'Bienestar', subtitle: 'Almohadas, masajeadores, difusores y cuidado', pickId: '2355575' },
     { slug: 'herramientas', title: 'Herramientas', subtitle: 'Hidrolavadoras, taladros, llaves y jardín', pickId: '2340368' }
   ];
@@ -572,7 +572,7 @@ function buildOutputs(root = ROOT) {
   for (const p of allCatalogProducts) categoryCounts[filterCategory(p)] = (categoryCounts[filterCategory(p)] || 0) + 1;
 
   // Keep hero carousel crisp and fast (max 12 curated products, always starting with escurridor-platos)
-  const heroCuratedIds = ['924885','1899391','1871681','1976352','2239504','2214563','1034609','2340368','2355575','2272811','2249824','1829387'];
+  const heroCuratedIds = ['924885','1899391','1871681','1976352','2239504','2214563','2311066','2340368','2355575','2272811','2249824','1829387'];
   const byDropiId = new Map(allCatalogProducts.map((p) => [String(p.dropiId), p]));
   const heroPool = heroCuratedIds.map((id) => byDropiId.get(id)).filter(Boolean);
   const heroSet = new Set(heroPool.map((p) => p.id));

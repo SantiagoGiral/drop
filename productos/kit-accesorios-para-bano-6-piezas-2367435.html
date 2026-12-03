@@ -22,8 +22,9 @@
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
   <link rel="manifest" href="../manifest.webmanifest">
-  <link rel="stylesheet" href="../css/styles.css?v=20261202-2">
-  <link rel="stylesheet" href="../css/draft-catalog.css?v=20261202-2">
+  <link rel="stylesheet" href="../css/styles.css?v=20261202-3">
+  <link rel="stylesheet" href="../css/draft-catalog.css?v=20261202-3">
+  <link rel="stylesheet" href="../css/cart.css?v=20261202-3">
   <meta property="og:type" content="product">
   <meta property="og:locale" content="es_CO">
   <meta property="og:site_name" content="Casa Clara">
@@ -36,8 +37,9 @@
   <meta name="twitter:title" content="Kit Accesorios para Baño x6 Piezas | Casa Clara Colombia">
   <meta name="twitter:description" content="Kit de 6 accesorios coordinados para organizar y decorar tu baño. Precio: .900 COP.">
   <meta name="twitter:image" content="https://casaclara.com.co/img/optimized/dropi-preview/dropi-2367435.webp">
-  <script src="../js/config.js?v=20261202-2" defer></script>
-  <script src="../js/main.js?v=20261202-2" defer></script>
+  <script src="../js/config.js?v=20261202-3" defer></script>
+  <script src="../js/main.js?v=20261202-3" defer></script>
+  <script src="../js/cart.js?v=20261202-3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inicio">Ir al producto</a>
@@ -52,6 +54,11 @@
       </a>
       <nav class="site-nav" aria-label="Navegación principal">
         <a class="nav-link" href="../index.html#productos">Volver al catálogo</a>
+        <button type="button" class="header-cart-btn" data-cart-open aria-label="Abrir carrito de compras">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header-cart-label">Carrito</span>
+          <span class="header-cart-badge is-empty" data-cart-count>0</span>
+        </button>
         <a class="header-cta" href="../index.html#productos" data-whatsapp-general="Hola, quiero consultar sobre los productos de Casa Clara.">WhatsApp <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
@@ -71,7 +78,10 @@
           <h2 class="product-features-title">Características</h2><ul class="product-features"><li>Set completo de 6 piezas para baño</li><li>Diseño uniforme que aporta orden y estilo</li><li>Ideal para organizar lavamanos y baño principal o social</li></ul>
 
           <div class="price-row"><span>Precio</span><strong>$100.900 <small>COP</small></strong></div>
-          <a class="button button-whatsapp" href="#" target="_blank" rel="noopener noreferrer" data-whatsapp-product="Kit Accesorios para Baño x6 Piezas" data-whatsapp-price="$100.900 COP"  data-whatsapp-note="contact-note"><svg class="whatsapp-svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.78 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.21-4.96-4.41-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.66.5.24.58.82 2 .89 2.14.07.15.12.32.02.51-.09.19-.14.31-.29.48-.15.17-.31.38-.44.51-.14.15-.3.3-.13.59.17.29.76 1.26 1.63 2.04 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg> Consultar y pedir por WhatsApp <span aria-hidden="true">↗</span></a>
+          <div class="product-detail-actions">
+            <button type="button" class="button button-cart" data-add-to-cart data-cart-id="dropi-2367435" data-cart-name="Kit Accesorios para Baño x6 Piezas" data-cart-price="100900" data-cart-price-label="Precio" data-cart-image="img/optimized/dropi-preview/dropi-2367435.webp"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg> Agregar al carrito</button>
+            <a class="button button-whatsapp" href="#" target="_blank" rel="noopener noreferrer" data-whatsapp-product="Kit Accesorios para Baño x6 Piezas" data-whatsapp-price="$100.900 COP"  data-whatsapp-note="contact-note"><svg class="whatsapp-svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.78 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.21-4.96-4.41-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.66.5.24.58.82 2 .89 2.14.07.15.12.32.02.51-.09.19-.14.31-.29.48-.15.17-.31.38-.44.51-.14.15-.3.3-.13.59.17.29.76 1.26 1.63 2.04 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg> Consultar y pedir por WhatsApp <span aria-hidden="true">↗</span></a>
+          </div>
           <p class="contact-note" id="contact-note">WhatsApp no está configurado. Añade un número en js/config.js para habilitar consultas.</p>
         </div>
       </article>
@@ -91,5 +101,19 @@
       <span>© <span id="year"></span> Casa Clara</span>
     </div>
   </footer>
+
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" tabindex="-1" hidden>
+    <div class="cart-drawer-header">
+      <h2 class="cart-drawer-title" id="cart-drawer-title">Tu carrito (0)</h2>
+      <button type="button" class="cart-drawer-close" data-cart-close aria-label="Cerrar carrito">×</button>
+    </div>
+    <div class="cart-drawer-body" id="cart-drawer-body"></div>
+    <div class="cart-drawer-footer" id="cart-drawer-footer" hidden></div>
+  </aside>
+  <div class="cart-toast" id="cart-toast" role="status" aria-live="polite">
+    <span id="cart-toast-msg">Producto agregado al carrito</span>
+    <button type="button" data-cart-open>Ver carrito</button>
+  </div>
 </body>
 </html>

@@ -394,6 +394,19 @@ img { max-width: 100%; }
   color: var(--muted);
 }
 .catalog-empty p { margin: 0 0 16px; font-size: 15px; }
+.catalog-pagination {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.catalog-pagination[hidden] { display: none; }
+.catalog-pagination-note {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
 
 /* Catalog Grid (preserves exact media query rules for automated tests) */
 .catalog-grid{display:grid;gap:24px}
@@ -1160,7 +1173,7 @@ img { max-width: 100%; }
 }
 .spaces-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
 }
 .space-card {

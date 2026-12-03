@@ -21,9 +21,10 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="preload" as="image" href="img/optimized/imagenDrop1.webp">
   {{HOME_SCHEMA}}
-  <link rel="stylesheet" href="css/styles.css?v=20261202-2">
-  <link rel="stylesheet" href="css/hero-carousel.css?v=20261202-2">
-  <link rel="stylesheet" href="css/draft-catalog.css?v=20261202-2">
+  <link rel="stylesheet" href="css/styles.css?v=20261202-3">
+  <link rel="stylesheet" href="css/hero-carousel.css?v=20261202-3">
+  <link rel="stylesheet" href="css/draft-catalog.css?v=20261202-3">
+  <link rel="stylesheet" href="css/cart.css?v=20261202-3">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CO">
   <meta property="og:site_name" content="Casa Clara">
@@ -38,8 +39,9 @@
   <meta name="twitter:title" content="Casa Clara | Organizadores y Productos para el Hogar en Colombia">
   <meta name="twitter:description" content="Catálogo curado de organizadores para cocina, baño, limpieza y hogar en Colombia. Consulta directa por WhatsApp.">
   <meta name="twitter:image" content="https://casaclara.com.co/img/og-casa-clara.jpg">
-  <script src="js/config.js?v=20261202-2" defer></script>
-  <script src="js/main.js?v=20261202-2" defer></script>
+  <script src="js/config.js?v=20261202-3" defer></script>
+  <script src="js/main.js?v=20261202-3" defer></script>
+  <script src="js/cart.js?v=20261202-3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#productos">Ir al catálogo</a>
@@ -47,22 +49,22 @@
     <div class="announcement-track">
       <span>✦ Catálogo Casa Clara Colombia</span>
       <span>•</span>
-      <span>{{HERO_TOTAL}} productos seleccionados para tu hogar</span>
+      <span>{{COUNT_ALL}} productos seleccionados para tu hogar</span>
       <span>•</span>
       <span>Precios claros en COP</span>
       <span>•</span>
       <span>Consulta directa y rápida por WhatsApp</span>
       <span>•</span>
-      <span>Cocina · Baño · Limpieza · Tecnología · Hogar</span>
+      <span>Cocina · Baño · Limpieza · Tecnología · Hogar · Mascotas · Bienestar · Herramientas</span>
       <span>✦ Catálogo Casa Clara Colombia</span>
       <span>•</span>
-      <span>{{HERO_TOTAL}} productos seleccionados para tu hogar</span>
+      <span>{{COUNT_ALL}} productos seleccionados para tu hogar</span>
       <span>•</span>
       <span>Precios claros en COP</span>
       <span>•</span>
       <span>Consulta directa y rápida por WhatsApp</span>
       <span>•</span>
-      <span>Cocina · Baño · Limpieza · Tecnología · Hogar</span>
+      <span>Cocina · Baño · Limpieza · Tecnología · Hogar · Mascotas · Bienestar · Herramientas</span>
     </div>
   </div>
   <div class="site-header-wrap">
@@ -79,6 +81,11 @@
         <a class="nav-link" href="#productos">Catálogo</a>
         <a class="nav-link" href="#como-pedir">Cómo pedir</a>
         <a class="nav-link" href="#preguntas">Preguntas</a>
+        <button type="button" class="header-cart-btn" data-cart-open aria-label="Abrir carrito de compras">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header-cart-label">Carrito</span>
+          <span class="header-cart-badge is-empty" data-cart-count>0</span>
+        </button>
         <a class="header-cta" href="#productos" data-whatsapp-general="Hola, quiero consultar sobre los productos del catálogo de Casa Clara.">WhatsApp <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
@@ -96,9 +103,9 @@
           <a class="button button-outline" href="#como-pedir">¿Cómo pedir?</a>
         </div>
         <ul class="hero-trust" aria-label="Ventajas de Casa Clara">
-          <li><strong>{{HERO_TOTAL}}</strong> productos en catálogo</li>
+          <li><strong>{{COUNT_ALL}}</strong> productos en catálogo</li>
           <li><strong>COP</strong> precios transparentes</li>
-          <li><strong>WhatsApp</strong> atención directa</li>
+          <li><strong>Contraentrega</strong> o Nequi por WhatsApp</li>
         </ul>
       </div>
       <div class="hero-art hero-product" data-hero-carousel aria-label="Productos destacados Casa Clara" aria-roledescription="carrusel">
@@ -174,11 +181,19 @@
         <button class="catalog-filter" type="button" data-catalog-filter="limpieza" aria-pressed="false">Limpieza <span class="filter-count" data-filter-count="limpieza">{{COUNT_LIMPIEZA}}</span></button>
         <button class="catalog-filter" type="button" data-catalog-filter="tecnologia" aria-pressed="false">Tecnolog&iacute;a <span class="filter-count" data-filter-count="tecnologia">{{COUNT_TECNOLOGIA}}</span></button>
         <button class="catalog-filter" type="button" data-catalog-filter="hogar" aria-pressed="false">Hogar <span class="filter-count" data-filter-count="hogar">{{COUNT_HOGAR}}</span></button>
+        <button class="catalog-filter" type="button" data-catalog-filter="mascotas" aria-pressed="false">Mascotas <span class="filter-count" data-filter-count="mascotas">{{COUNT_MASCOTAS}}</span></button>
+        <button class="catalog-filter" type="button" data-catalog-filter="bienestar" aria-pressed="false">Bienestar <span class="filter-count" data-filter-count="bienestar">{{COUNT_BIENESTAR}}</span></button>
+        <button class="catalog-filter" type="button" data-catalog-filter="herramientas" aria-pressed="false">Herramientas <span class="filter-count" data-filter-count="herramientas">{{COUNT_HERRAMIENTAS}}</span></button>
       </div>
       <p class="catalog-filter-status" id="catalog-filter-status" role="status" aria-live="polite">Mostrando todos los productos.</p>
 
       <div class="catalog-grid">
         {{PRODUCT_CARDS}}
+      </div>
+
+      <div class="catalog-pagination" id="catalog-pagination" hidden>
+        <button class="button button-outline" type="button" data-catalog-load-more>Cargar más productos</button>
+        <p class="catalog-pagination-note" id="catalog-pagination-note"></p>
       </div>
 
       <div class="catalog-empty" id="catalog-empty" hidden>
@@ -257,6 +272,9 @@
           <li><a href="#productos" data-footer-category="limpieza">Limpieza</a></li>
           <li><a href="#productos" data-footer-category="tecnologia">Tecnología</a></li>
           <li><a href="#productos" data-footer-category="hogar">Hogar</a></li>
+          <li><a href="#productos" data-footer-category="mascotas">Mascotas</a></li>
+          <li><a href="#productos" data-footer-category="bienestar">Bienestar</a></li>
+          <li><a href="#productos" data-footer-category="herramientas">Herramientas</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -278,5 +296,19 @@
     <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.78 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.21-4.96-4.41-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.66.5.24.58.82 2 .89 2.14.07.15.12.32.02.51-.09.19-.14.31-.29.48-.15.17-.31.38-.44.51-.14.15-.3.3-.13.59.17.29.76 1.26 1.63 2.04 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg>
     <span>WhatsApp</span>
   </a>
+
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" tabindex="-1" hidden>
+    <div class="cart-drawer-header">
+      <h2 class="cart-drawer-title" id="cart-drawer-title">Tu carrito (0)</h2>
+      <button type="button" class="cart-drawer-close" data-cart-close aria-label="Cerrar carrito">×</button>
+    </div>
+    <div class="cart-drawer-body" id="cart-drawer-body"></div>
+    <div class="cart-drawer-footer" id="cart-drawer-footer" hidden></div>
+  </aside>
+  <div class="cart-toast" id="cart-toast" role="status" aria-live="polite">
+    <span id="cart-toast-msg">Producto agregado al carrito</span>
+    <button type="button" data-cart-open>Ver carrito</button>
+  </div>
 </body>
 </html>

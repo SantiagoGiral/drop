@@ -152,13 +152,18 @@
   const sortSelect = document.querySelector("[data-catalog-sort]");
   const emptyState = document.getElementById("catalog-empty");
   const resetButton = document.querySelector("[data-catalog-reset]");
+  const loadMoreWrap = document.getElementById("catalog-pagination");
+  const loadMoreBtn = document.querySelector("[data-catalog-load-more]");
+  const loadMoreNote = document.getElementById("catalog-pagination-note");
 
   if (catalogGrid && filterButtons.length) {
-    const cards = [...catalogGrid.querySelectorAll(".catalog-card")];
+    const PAGE_SIZE = 24;
+    let cards = [...catalogGrid.querySelectorAll(".catalog-card")];
     const filterStatus = document.getElementById("catalog-filter-status");
     const originalOrder = new Map(cards.map((card, idx) => [card, idx]));
     let activeCategory = "all";
     let searchQuery = "";
+    let visibleLimit = PAGE_SIZE;
 
     const normalize = (text) =>
       String(text || "")
@@ -169,15 +174,21 @@
 
     const applyCatalogState = () => {
       const normalizedQuery = normalize(searchQuery);
-      let visible = 0;
+      let matched = 0;
+      let shown = 0;
 
       cards.forEach((card) => {
         const matchesCategory = activeCategory === "all" || card.dataset.category === activeCategory;
         const haystack = normalize(card.dataset.searchText || card.textContent);
         const matchesSearch = !normalizedQuery || haystack.includes(normalizedQuery);
-        const show = matchesCategory && matchesSearch;
+        const matches = matchesCategory && matchesSearch;
+        if (matches) matched++;
+        const show = matches && shown < visibleLimit;
         card.hidden = !show;
-        if (show) visible++;
+        if (show) {
+          shown++;
+          card.classList.add("is-visible");
+        }
       });
 
       filterButtons.forEach((filter) => {
@@ -186,18 +197,24 @@
         filter.setAttribute("aria-pressed", String(active));
       });
 
-      if (emptyState) emptyState.hidden = visible > 0;
+      if (emptyState) emptyState.hidden = matched > 0;
+      if (loadMoreWrap) {
+        const remaining = Math.max(0, matched - shown);
+        loadMoreWrap.hidden = remaining === 0;
+        if (loadMoreBtn) loadMoreBtn.textContent = `Cargar más productos (+${Math.min(PAGE_SIZE, remaining)})`;
+        if (loadMoreNote) loadMoreNote.textContent = `Mostrando ${shown} de ${matched} productos disponibles`;
+      }
       if (filterStatus) {
         if (normalizedQuery) {
-          filterStatus.textContent = `Mostrando ${visible} de ${cards.length} productos para "${searchQuery.trim()}".`;
+          filterStatus.textContent = `Mostrando ${shown} de ${matched} resultados para "${searchQuery.trim()}" (catálogo total: ${cards.length}).`;
         } else {
-          filterStatus.textContent = `Mostrando ${visible} de ${cards.length} productos.`;
+          filterStatus.textContent = `Mostrando ${shown} de ${matched} productos.`;
         }
       }
     };
 
     const applySort = (mode) => {
-      const sorted = [...cards].sort((a, b) => {
+      cards = [...cards].sort((a, b) => {
         const priceA = Number(a.dataset.price || 0);
         const priceB = Number(b.dataset.price || 0);
         const nameA = normalize(a.dataset.name || a.querySelector("h3")?.textContent);
@@ -207,18 +224,22 @@
         if (mode === "name-asc") return nameA.localeCompare(nameB, "es");
         return originalOrder.get(a) - originalOrder.get(b);
       });
-      sorted.forEach((card) => catalogGrid.appendChild(card));
+      cards.forEach((card) => catalogGrid.appendChild(card));
+      visibleLimit = PAGE_SIZE;
+      applyCatalogState();
     };
 
     filterButtons.forEach((button) => {
       button.addEventListener("click", () => {
         activeCategory = button.dataset.catalogFilter || "all";
+        visibleLimit = PAGE_SIZE;
         applyCatalogState();
       });
     });
 
     searchInput?.addEventListener("input", () => {
       searchQuery = searchInput.value;
+      visibleLimit = PAGE_SIZE;
       applyCatalogState();
     });
 
@@ -226,26 +247,46 @@
       applySort(sortSelect.value);
     });
 
+    loadMoreBtn?.addEventListener("click", () => {
+      visibleLimit += PAGE_SIZE;
+      applyCatalogState();
+    });
+
     resetButton?.addEventListener("click", () => {
       activeCategory = "all";
       searchQuery = "";
+      visibleLimit = PAGE_SIZE;
       if (searchInput) searchInput.value = "";
       if (sortSelect) {
         sortSelect.value = "featured";
         applySort("featured");
+      } else {
+        applyCatalogState();
       }
-      applyCatalogState();
     });
 
-    // Footer category quick links
+    // Footer & space card category quick links
     document.querySelectorAll("[data-footer-category]").forEach((link) => {
       link.addEventListener("click", () => {
         const cat = link.dataset.footerCategory;
         if (cat) {
           activeCategory = cat;
+          visibleLimit = PAGE_SIZE;
           applyCatalogState();
         }
       });
+    });
+
+    // Reveal all cards if hero link jumps to a hidden card
+    document.querySelector("[data-hero-product-link]")?.addEventListener("click", (e) => {
+      const target = document.getElementById(e.currentTarget.hash.slice(1));
+      if (target?.hidden) {
+        activeCategory = "all";
+        searchQuery = "";
+        if (searchInput) searchInput.value = "";
+        visibleLimit = cards.length;
+        applyCatalogState();
+      }
     });
 
     // Support URL parameters (?q=... and ?categoria=...) for Google Sitelinks Search Box & shareable links
@@ -259,9 +300,7 @@
       searchInput.value = initialQuery;
       searchQuery = initialQuery;
     }
-    if (initialCat || initialQuery) {
-      applyCatalogState();
-    }
+    applyCatalogState();
   }
 
   // Hero Carousel

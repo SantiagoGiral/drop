@@ -12,7 +12,7 @@ const published = data.products.filter((p) => p.status === 'published');
 const drafts = data.products.filter((p) => p.status === 'draft');
 const totalProducts = published.length;
 
-assert.equal(published.length, 41, 'los 41 productos del catálogo están publicados');
+assert.equal(published.length, 150, 'los 150 productos del catálogo están publicados');
 assert.equal(drafts.length, 0, 'no quedan productos en estado borrador');
 for (const [id, price] of expectedCore) {
   const item = published.find((p) => p.dropiId === id);
@@ -106,13 +106,14 @@ assert.ok(sitemap.includes('xmlns:image=') && sitemap.includes('<image:loc>'), '
 assert.equal((homepage.match(/class="catalog-card"/g) || []).length, totalProducts, `portada muestra ${totalProducts} productos publicados`);
 assert.ok(!homepage.includes('preview-card'), 'no quedan tarjetas en modo borrador');
 assert.ok(!homepage.includes('Pendientes de confirmar'), 'no quedan textos de borrador pendientes en portada');
-assert.equal((homepage.match(/data-catalog-filter=/g) || []).length, 6, 'portada ofrece filtro general y cinco categorías');
+assert.equal((homepage.match(/data-catalog-filter=/g) || []).length, 9, 'portada ofrece filtro general y ocho categorías');
 assert.match(homepage, /hero-product[\s\S]*img\/(?:optimized\/)?imagenDrop1\.(?:jpg|webp)/);
 assert.equal((fs.readFileSync(path.join(root,'templates/index.html'),'utf8').match(/data-hero-title/g) || []).length, 1, 'el pie del carrusel no duplica el título');
-assert.equal((homepage.match(/data-hero-slide(?:\s|>)/g) || []).length, totalProducts, 'carrusel destaca todos los productos');
+assert.equal((homepage.match(/data-hero-slide(?:\s|>)/g) || []).length, 12, 'carrusel hero optimizado a 12 productos destacados');
 for (const control of ['data-hero-previous','data-hero-next','data-hero-toggle','data-hero-count']) assert.ok(homepage.includes(control), `carrusel incluye control ${control}`);
 assert.ok(homepage.includes('data-hero-product-id="escurridor-platos"') && homepage.includes('id="product-escurridor-platos"'), 'carrusel enlaza a la tarjeta del producto activo');
-assert.equal((homepage.match(/data-category="(?:cocina|bano|limpieza|tecnologia|hogar)"/g) || []).length, totalProducts, 'todas las tarjetas tienen categoría filtrable');
+assert.equal((homepage.match(/data-category="(?:cocina|bano|limpieza|tecnologia|hogar|mascotas|bienestar|herramientas)"/g) || []).length, totalProducts, 'todas las tarjetas tienen categoría filtrable');
+assert.ok(homepage.includes('data-catalog-load-more'), 'portada incluye paginación Cargar más para rendimiento en publicidad');
 
 const mainScript = fs.readFileSync(path.join(root,'js/main.js'),'utf8');
 assert.match(mainScript, /const caption = heroCarousel\.querySelector\('\.hero-product-caption'\)/, 'el carrusel limita las actualizaciones al pie del producto');
@@ -132,8 +133,10 @@ assert.ok(!sitemap.includes('set-utensilios'), 'set no agregado');
 assert.ok(homepage.includes('img/logo-casa-clara-mark.png'), 'la portada integra el logo oficial de Casa Clara');
 assert.ok(homepage.includes('"@type":"Organization"') && homepage.includes('"@type":"WebSite"') && homepage.includes('"@type":"ItemList"') && homepage.includes('"@type":"FAQPage"'), 'la portada incluye datos estructurados completos para Google');
 assert.ok(homepage.includes('data-catalog-search') && homepage.includes('data-catalog-sort'), 'la portada incluye buscador y selector de ordenamiento');
-assert.match(homepage, /js\/main\.js\?v=20261202-2/, 'la portada carga la versión actualizada del JavaScript');
-assert.match(homepage, /js\/config\.js\?v=20261202-2/, 'la portada carga la versión actualizada de config.js');
+assert.match(homepage, /js\/main\.js\?v=20261202-3/, 'la portada carga la versión actualizada del JavaScript');
+assert.match(homepage, /js\/config\.js\?v=20261202-3/, 'la portada carga la versión actualizada de config.js');
+assert.match(homepage, /js\/cart\.js\?v=20261202-3/, 'la portada carga el módulo de carrito y checkout');
+assert.ok(homepage.includes('id="cart-drawer"') && homepage.includes('data-add-to-cart'), 'la portada incluye el carrito deslizable y botones para agregar');
 assert.ok(homepage.includes('data-offers-slider') && homepage.includes('class="spaces-grid"'), 'la portada incluye el carrusel de ofertas destacadas y explorador de espacios');
 
 const gridCss = fs.readFileSync(path.join(root, 'css/styles.css'), 'utf8');

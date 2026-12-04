@@ -10,6 +10,7 @@ window.STORE_CONFIG = {
   },
   tracking: {
     metaPixelId: "1132001369631154",
+    metaPixelIds: ["1132001369631154", "1446619144128500"],
     tiktokPixelId: null  // Pega aquí tu ID de TikTok Pixel cuando lances campañas
   }
 };

@@ -7,39 +7,292 @@
   }
 
   const prefersReducedMotion = Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
+  const supportsFinePointer = Boolean(window.matchMedia?.("(pointer: fine)").matches);
 
-  // Reading / scroll progress bar along header
+  // Reading / scroll progress bar, sticky header state & back-to-top button
   const scrollProgressBar = document.querySelector("[data-scroll-progress]");
-  if (scrollProgressBar) {
+  const backToTopBtn = document.querySelector("[data-back-to-top]");
+  {
     let ticking = false;
-    const updateScrollProgress = () => {
-      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-      const ratio = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
-      scrollProgressBar.style.transform = `scaleX(${ratio})`;
+    const updateScrollUI = () => {
+      const y = window.scrollY || 0;
+      document.body.classList.toggle("is-scrolled", y > 24);
+      if (scrollProgressBar) {
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = scrollable > 0 ? Math.min(1, Math.max(0, y / scrollable)) : 0;
+        scrollProgressBar.style.transform = `scaleX(${ratio})`;
+      }
+      if (backToTopBtn) {
+        const showTop = y > 540;
+        if (showTop) {
+          backToTopBtn.hidden = false;
+          window.requestAnimationFrame(() => backToTopBtn.classList.add("is-visible"));
+        } else {
+          backToTopBtn.classList.remove("is-visible");
+          window.setTimeout(() => {
+            if ((window.scrollY || 0) <= 540) backToTopBtn.hidden = true;
+          }, 260);
+        }
+      }
       ticking = false;
     };
     window.addEventListener("scroll", () => {
       if (!ticking) {
         ticking = true;
-        window.requestAnimationFrame(updateScrollProgress);
+        window.requestAnimationFrame(updateScrollUI);
       }
     }, { passive: true });
-    updateScrollProgress();
+    backToTopBtn?.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
+    });
+    updateScrollUI();
   }
 
-  // Smooth scroll-reveal animations
-  if (!prefersReducedMotion && "IntersectionObserver" in window) {
+  // Desktop Categories Dropdown (accessible click + Escape + outside click)
+  const navDropdown = document.querySelector("[data-nav-dropdown]");
+  const navDropdownTrigger = navDropdown?.querySelector("[data-nav-dropdown-trigger]");
+  const navDropdownPanel = navDropdown?.querySelector(".nav-dropdown-panel");
+  const closeNavDropdown = () => {
+    if (!navDropdownTrigger || !navDropdownPanel) return;
+    navDropdownTrigger.setAttribute("aria-expanded", "false");
+    navDropdownPanel.classList.remove("is-open");
+    window.setTimeout(() => {
+      if (navDropdownTrigger.getAttribute("aria-expanded") === "false") {
+        navDropdownPanel.hidden = true;
+      }
+    }, 200);
+  };
+  if (navDropdownTrigger && navDropdownPanel) {
+    navDropdownTrigger.addEventListener("click", () => {
+      const open = navDropdownTrigger.getAttribute("aria-expanded") === "true";
+      if (open) {
+        closeNavDropdown();
+      } else {
+        navDropdownPanel.hidden = false;
+        navDropdownTrigger.setAttribute("aria-expanded", "true");
+        window.requestAnimationFrame(() => navDropdownPanel.classList.add("is-open"));
+      }
+    });
+    navDropdownPanel.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeNavDropdown));
+    document.addEventListener("click", (e) => {
+      if (!navDropdown.contains(e.target)) closeNavDropdown();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && navDropdownTrigger.getAttribute("aria-expanded") === "true") {
+        closeNavDropdown();
+        navDropdownTrigger.focus();
+      }
+    });
+  }
+
+  // Accessible Mobile Navigation Drawer
+  const mobileMenuOpenBtn = document.querySelector("[data-mobile-menu-open]");
+  const mobileDrawer = document.getElementById("mobile-nav-drawer");
+  const mobileBackdrop = document.getElementById("mobile-nav-backdrop");
+  if (mobileMenuOpenBtn && mobileDrawer && mobileBackdrop) {
+    const closeMobileNav = (restoreFocus = false) => {
+      mobileDrawer.classList.remove("is-open");
+      mobileBackdrop.classList.remove("is-open");
+      mobileMenuOpenBtn.setAttribute("aria-expanded", "false");
+      document.body.style.overflow = "";
+      window.setTimeout(() => {
+        if (!mobileDrawer.classList.contains("is-open")) {
+          mobileDrawer.hidden = true;
+          mobileBackdrop.hidden = true;
+        }
+      }, 280);
+      if (restoreFocus) mobileMenuOpenBtn.focus();
+    };
+    const openMobileNav = () => {
+      mobileDrawer.hidden = false;
+      mobileBackdrop.hidden = false;
+      mobileMenuOpenBtn.setAttribute("aria-expanded", "true");
+      document.body.style.overflow = "hidden";
+      window.requestAnimationFrame(() => {
+        mobileDrawer.classList.add("is-open");
+        mobileBackdrop.classList.add("is-open");
+      });
+      mobileDrawer.focus?.();
+    };
+    mobileMenuOpenBtn.addEventListener("click", openMobileNav);
+    mobileDrawer.querySelector("[data-mobile-menu-close]")?.addEventListener("click", () => closeMobileNav(true));
+    mobileBackdrop.addEventListener("click", () => closeMobileNav(true));
+    mobileDrawer.querySelectorAll("[data-mobile-nav-link]").forEach((link) => {
+      link.addEventListener("click", () => closeMobileNav(false));
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !mobileDrawer.hidden) closeMobileNav(true);
+    });
+  }
+
+  // Header search shortcut button -> scroll & focus catalog search
+  document.querySelector("[data-header-search-focus]")?.addEventListener("click", () => {
+    const input = document.querySelector("[data-catalog-search]");
+    if (input) {
+      input.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "center" });
+      window.setTimeout(() => input.focus(), prefersReducedMotion ? 0 : 320);
+    }
+  });
+
+  // Active section scroll-spy for header navigation links
+  const navLinks = [...document.querySelectorAll('.site-nav .nav-link[href^="#"]')];
+  if (navLinks.length && "IntersectionObserver" in window) {
+    const sections = navLinks
+      .map((link) => ({ link, section: document.querySelector(link.getAttribute("href")) }))
+      .filter((entry) => entry.section);
+    if (sections.length) {
+      const spy = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            navLinks.forEach((l) => l.classList.remove("is-active"));
+            const match = sections.find((s) => s.section === entry.target);
+            match?.link.classList.add("is-active");
+          }
+        });
+      }, { rootMargin: "-32% 0px -56% 0px", threshold: 0.01 });
+      sections.forEach(({ section }) => spy.observe(section));
+    }
+  }
+
+  // 21st.dev-inspired mouse-reactive hero ambient spotlight & subtle 3D stage tilt
+  if (!prefersReducedMotion && supportsFinePointer) {
+    const heroSection = document.querySelector("[data-hero-spotlight]");
+    if (heroSection) {
+      let heroFrame = 0;
+      let hx = 0;
+      let hy = 0;
+      heroSection.addEventListener("pointermove", (e) => {
+        const rect = heroSection.getBoundingClientRect();
+        hx = e.clientX - rect.left;
+        hy = e.clientY - rect.top;
+        heroSection.classList.add("is-pointer-active");
+        if (!heroFrame) {
+          heroFrame = window.requestAnimationFrame(() => {
+            heroSection.style.setProperty("--hero-mx", `${hx.toFixed(1)}px`);
+            heroSection.style.setProperty("--hero-my", `${hy.toFixed(1)}px`);
+            heroFrame = 0;
+          });
+        }
+      }, { passive: true });
+      heroSection.addEventListener("pointerleave", () => {
+        heroSection.classList.remove("is-pointer-active");
+      });
+    }
+
+    const heroStage = document.querySelector("[data-hero-carousel]");
+    if (heroStage) {
+      heroStage.addEventListener("pointermove", (e) => {
+        const rect = heroStage.getBoundingClientRect();
+        const px = (e.clientX - rect.left) / rect.width - 0.5;
+        const py = (e.clientY - rect.top) / rect.height - 0.5;
+        heroStage.style.setProperty("--tilt-x", `${(-py * 3.6).toFixed(2)}deg`);
+        heroStage.style.setProperty("--tilt-y", `${(px * 4.2).toFixed(2)}deg`);
+      }, { passive: true });
+      heroStage.addEventListener("pointerleave", () => {
+        heroStage.style.setProperty("--tilt-x", "0deg");
+        heroStage.style.setProperty("--tilt-y", "0deg");
+      });
+    }
+
+    // 21st.dev-inspired pointer-tracking spotlight glow on cards
+    const spotlightSelector = ".catalog-card, .offer-slide-card, .space-card, .step-card, .related-card";
+    let activeSpotCard = null;
+    let spotFrame = 0;
+    let spotX = 0;
+    let spotY = 0;
+    document.addEventListener("pointermove", (e) => {
+      const card = e.target instanceof Element ? e.target.closest(spotlightSelector) : null;
+      if (activeSpotCard && activeSpotCard !== card) {
+        activeSpotCard.classList.remove("is-spot-active");
+        activeSpotCard = null;
+      }
+      if (!card) return;
+      activeSpotCard = card;
+      const rect = card.getBoundingClientRect();
+      spotX = e.clientX - rect.left;
+      spotY = e.clientY - rect.top;
+      card.classList.add("is-spot-active");
+      if (!spotFrame) {
+        spotFrame = window.requestAnimationFrame(() => {
+          if (activeSpotCard) {
+            activeSpotCard.style.setProperty("--spot-x", `${spotX.toFixed(1)}px`);
+            activeSpotCard.style.setProperty("--spot-y", `${spotY.toFixed(1)}px`);
+          }
+          spotFrame = 0;
+        });
+      }
+    }, { passive: true });
+    document.addEventListener("pointerleave", () => {
+      if (activeSpotCard) {
+        activeSpotCard.classList.remove("is-spot-active");
+        activeSpotCard = null;
+      }
+    });
+  }
+
+  // Animated numeric counter for hero catalog count
+  if (!prefersReducedMotion) {
+    document.querySelectorAll("[data-count-up]").forEach((el) => {
+      const target = Number.parseInt(el.dataset.countUp || el.textContent, 10);
+      if (!Number.isFinite(target) || target <= 1) return;
+      const duration = 900;
+      const start = performance.now();
+      const stepCount = (now) => {
+        const progress = Math.min(1, (now - start) / duration);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = String(Math.max(1, Math.round(eased * target)));
+        if (progress < 1) window.requestAnimationFrame(stepCount);
+      };
+      window.requestAnimationFrame(stepCount);
+    });
+  }
+
+  // Smooth animated FAQ accordion (progressive enhancement over semantic <details>)
+  document.querySelectorAll("[data-smooth-accordion] details.faq-item").forEach((details) => {
+    const summary = details.querySelector("summary");
+    const answer = details.querySelector(".faq-answer");
+    if (!summary || !answer || prefersReducedMotion || typeof answer.animate !== "function") return;
+    let animation = null;
+    summary.addEventListener("click", (event) => {
+      event.preventDefault();
+      if (animation) animation.cancel();
+      if (details.open) {
+        const startHeight = answer.offsetHeight;
+        animation = answer.animate(
+          [
+            { height: `${startHeight}px`, opacity: 1 },
+            { height: "0px", opacity: 0 }
+          ],
+          { duration: 260, easing: "cubic-bezier(0.22, 1, 0.36, 1)" }
+        );
+        animation.onfinish = () => {
+          details.open = false;
+          animation = null;
+        };
+      } else {
+        details.open = true;
+        const targetHeight = answer.offsetHeight;
+        animation = answer.animate(
+          [
+            { height: "0px", opacity: 0 },
+            { height: `${targetHeight}px`, opacity: 1 }
+          ],
+          { duration: 320, easing: "cubic-bezier(0.22, 1, 0.36, 1)" }
+        );
+        animation.onfinish = () => {
+          animation = null;
+        };
+      }
+    });
+  });
+
+  // Fallback scroll-reveal animations only when GSAP is unavailable
+  if (!prefersReducedMotion && !window.gsap && "IntersectionObserver" in window) {
     const revealTargets = [
-      ...document.querySelectorAll(".reveal-on-scroll, .catalog-card, .step-card, .faq-item, .related-card")
+      ...document.querySelectorAll(".reveal-on-scroll")
     ];
     if (revealTargets.length) {
       document.documentElement.classList.add("has-reveal");
-      revealTargets.forEach((el, idx) => {
-        el.classList.add("reveal-on-scroll");
-        if (!el.style.getPropertyValue("--stagger")) {
-          el.style.setProperty("--stagger", String(idx % 6));
-        }
-      });
       const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
@@ -149,9 +402,11 @@
   const catalogGrid = document.querySelector(".catalog-grid");
   const filterButtons = [...document.querySelectorAll("[data-catalog-filter]")];
   const searchInput = document.querySelector("[data-catalog-search]");
+  const searchClearBtn = document.querySelector("[data-catalog-search-clear]");
   const sortSelect = document.querySelector("[data-catalog-sort]");
   const emptyState = document.getElementById("catalog-empty");
   const resetButton = document.querySelector("[data-catalog-reset]");
+  const inlineResetButton = document.querySelector("[data-catalog-reset-inline]");
   const loadMoreWrap = document.getElementById("catalog-pagination");
   const loadMoreBtn = document.querySelector("[data-catalog-load-more]");
   const loadMoreNote = document.getElementById("catalog-pagination-note");
@@ -172,7 +427,7 @@
         .toLowerCase()
         .trim();
 
-    const applyCatalogState = () => {
+    const applyCatalogState = (animateEntrance = false) => {
       const normalizedQuery = normalize(searchQuery);
       let matched = 0;
       let shown = 0;
@@ -184,10 +439,17 @@
         const matches = matchesCategory && matchesSearch;
         if (matches) matched++;
         const show = matches && shown < visibleLimit;
+        const wasHidden = card.hidden;
         card.hidden = !show;
         if (show) {
           shown++;
           card.classList.add("is-visible");
+          if (animateEntrance && !prefersReducedMotion && (wasHidden || shown <= PAGE_SIZE)) {
+            card.classList.remove("is-entering");
+            card.style.setProperty("--enter-i", String((shown - 1) % 12));
+            void card.offsetWidth;
+            card.classList.add("is-entering");
+          }
         }
       });
 
@@ -197,6 +459,8 @@
         filter.setAttribute("aria-pressed", String(active));
       });
 
+      if (searchClearBtn) searchClearBtn.hidden = !searchQuery.trim();
+      if (inlineResetButton) inlineResetButton.hidden = activeCategory === "all" && !normalizedQuery;
       if (emptyState) emptyState.hidden = matched > 0;
       if (loadMoreWrap) {
         const remaining = Math.max(0, matched - shown);
@@ -233,14 +497,14 @@
       button.addEventListener("click", () => {
         activeCategory = button.dataset.catalogFilter || "all";
         visibleLimit = PAGE_SIZE;
-        applyCatalogState();
+        applyCatalogState(true);
       });
     });
 
     searchInput?.addEventListener("input", () => {
       searchQuery = searchInput.value;
       visibleLimit = PAGE_SIZE;
-      applyCatalogState();
+      applyCatalogState(false);
     });
 
     sortSelect?.addEventListener("change", () => {
@@ -249,10 +513,10 @@
 
     loadMoreBtn?.addEventListener("click", () => {
       visibleLimit += PAGE_SIZE;
-      applyCatalogState();
+      applyCatalogState(true);
     });
 
-    resetButton?.addEventListener("click", () => {
+    const resetCatalogAll = () => {
       activeCategory = "all";
       searchQuery = "";
       visibleLimit = PAGE_SIZE;
@@ -261,9 +525,22 @@
         sortSelect.value = "featured";
         applySort("featured");
       } else {
-        applyCatalogState();
+        applyCatalogState(true);
       }
+    };
+
+    searchClearBtn?.addEventListener("click", () => {
+      searchQuery = "";
+      if (searchInput) {
+        searchInput.value = "";
+        searchInput.focus();
+      }
+      visibleLimit = PAGE_SIZE;
+      applyCatalogState(true);
     });
+
+    resetButton?.addEventListener("click", resetCatalogAll);
+    inlineResetButton?.addEventListener("click", resetCatalogAll);
 
     // Footer & space card category quick links
     document.querySelectorAll("[data-footer-category]").forEach((link) => {
@@ -342,6 +619,10 @@
           slide.hidden = !selected;
           slide.setAttribute("aria-hidden", String(!selected));
         });
+        if (caption && !prefersReducedMotion) {
+          caption.classList.add("is-updating");
+          window.setTimeout(() => caption.classList.remove("is-updating"), 180);
+        }
         if (count) count.textContent = `${String(current + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
         if (category) category.textContent = active.dataset.heroCategory || "";
         if (title) title.textContent = active.dataset.heroName || "";
@@ -493,6 +774,27 @@
     }, { passive: true });
   });
 
+  // Product detail quantity selector (clamped 1..99)
+  const detailQtyInput = document.querySelector("[data-detail-qty-input]");
+  const getDetailQty = () => {
+    if (!detailQtyInput) return 1;
+    const n = Number.parseInt(detailQtyInput.value, 10);
+    return Number.isFinite(n) ? Math.min(99, Math.max(1, n)) : 1;
+  };
+  if (detailQtyInput) {
+    const setDetailQty = (val) => {
+      const clamped = Math.min(99, Math.max(1, Number.parseInt(val, 10) || 1));
+      detailQtyInput.value = String(clamped);
+      detailQtyInput.dispatchEvent(new Event("change", { bubbles: true }));
+    };
+    document.querySelector("[data-detail-qty-dec]")?.addEventListener("click", () => setDetailQty(getDetailQty() - 1));
+    document.querySelector("[data-detail-qty-inc]")?.addEventListener("click", () => setDetailQty(getDetailQty() + 1));
+    detailQtyInput.addEventListener("change", () => {
+      const clamped = getDetailQty();
+      if (String(clamped) !== detailQtyInput.value) detailQtyInput.value = String(clamped);
+    });
+  }
+
   // WhatsApp product CTA buttons
   document.querySelectorAll("[data-whatsapp-product]").forEach((button) => {
     const note = document.getElementById(button.dataset.whatsappNote);
@@ -502,12 +804,19 @@
     const picker = pickerId ? document.querySelector(`[data-color-picker="${pickerId}"]`) : null;
     const variantSelectId = button.dataset.whatsappVariantSelect;
     const variantSelect = variantSelectId ? document.querySelector(`[data-whatsapp-variant-select="${variantSelectId}"]`) : null;
+    const isDetailBtn = Boolean(button.closest(".product-detail-actions"));
+
+    const qtySuffix = () => {
+      if (!isDetailBtn) return "";
+      const q = getDetailQty();
+      return q > 1 ? ` Cantidad: ${q}.` : "";
+    };
 
     if (number) {
       if (variantSelect) {
         button.setAttribute("aria-disabled", "true");
         button.textContent = "Selecciona una opción";
-        variantSelect.addEventListener("change", () => {
+        const updateVariantLink = () => {
           const option = variantSelect.selectedOptions[0];
           if (!option?.value) {
             button.setAttribute("aria-disabled", "true");
@@ -515,7 +824,7 @@
             return;
           }
           const selectedPrice = option.dataset.priceText || price;
-          const message = `Hola, quiero consultar y hacer un pedido de ${product}. Variante seleccionada: ${option.value}. Precio: ${selectedPrice}.`;
+          const message = `Hola, estoy interesado en el producto ${product}. Variante seleccionada: ${option.value}.${qtySuffix()} Precio: ${selectedPrice}. ¿Podrían brindarme más información?`;
           button.href = `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
           button.target = "_blank";
           button.rel = "noopener noreferrer";
@@ -523,13 +832,25 @@
           button.setAttribute("aria-label", `Consultar y pedir ${product}, variante ${option.value}, por WhatsApp`);
           button.removeAttribute("aria-disabled");
           if (note) note.textContent = "Se abrirá WhatsApp con el mensaje listo para revisar y enviar.";
-        });
+        };
+        variantSelect.addEventListener("change", updateVariantLink);
+        if (isDetailBtn && detailQtyInput) detailQtyInput.addEventListener("change", updateVariantLink);
         button.addEventListener("click", (event) => {
           if (button.getAttribute("aria-disabled") === "true") event.preventDefault();
         });
       } else if (picker) {
         let selectedColor = "";
         button.setAttribute("aria-disabled", "true");
+
+        const updateColorLink = () => {
+          if (!selectedColor) return;
+          const message = `Hola, estoy interesado en el producto ${product}. Color consultado: ${selectedColor}.${qtySuffix()} Precio: ${price}. ¿Podrían brindarme más información?`;
+          button.href = `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
+          button.target = "_blank";
+          button.rel = "noopener noreferrer";
+          button.setAttribute("aria-label", `Consultar ${product}, color ${selectedColor}, por WhatsApp`);
+          button.removeAttribute("aria-disabled");
+        };
 
         picker.querySelectorAll("[data-color-value]").forEach((option) => {
           option.addEventListener("click", () => {
@@ -539,18 +860,14 @@
               colorOption.setAttribute("aria-pressed", String(selected));
               colorOption.classList.toggle("is-selected", selected);
             });
-
-            const message = `Hola, quiero consultar y hacer un pedido de ${product}. Color consultado: ${selectedColor}. Precio: ${price}.`;
-            button.href = `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
-            button.target = "_blank";
-            button.rel = "noopener noreferrer";
-            button.setAttribute("aria-label", `Consultar ${product}, color ${selectedColor}, por WhatsApp`);
-            button.removeAttribute("aria-disabled");
+            updateColorLink();
             if (note) {
               note.textContent = `Color seleccionado para consultar: ${selectedColor}. La disponibilidad debe confirmarse con el proveedor.`;
             }
           });
         });
+
+        if (isDetailBtn && detailQtyInput) detailQtyInput.addEventListener("change", updateColorLink);
 
         button.addEventListener("click", (event) => {
           if (!selectedColor) {
@@ -561,12 +878,16 @@
           }
         });
       } else {
-        const message = `Hola, quiero consultar y hacer un pedido de ${product}. Precio: ${price}.`;
-        button.href = `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
-        button.target = "_blank";
-        button.rel = "noopener noreferrer";
-        button.setAttribute("aria-label", `Consultar y pedir ${product} por WhatsApp`);
-        button.removeAttribute("aria-disabled");
+        const updateBaseLink = () => {
+          const message = `Hola, estoy interesado en el producto ${product}.${qtySuffix()} Precio: ${price}. ¿Podrían brindarme más información?`;
+          button.href = `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
+          button.target = "_blank";
+          button.rel = "noopener noreferrer";
+          button.setAttribute("aria-label", `Consultar y pedir ${product} por WhatsApp`);
+          button.removeAttribute("aria-disabled");
+        };
+        updateBaseLink();
+        if (isDetailBtn && detailQtyInput) detailQtyInput.addEventListener("change", updateBaseLink);
         if (note) {
           note.textContent = "Se abrirá WhatsApp con el mensaje de consulta listo para revisar y enviar.";
         }

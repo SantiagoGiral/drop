@@ -4,6 +4,7 @@ const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
 const os = require('node:os');
+const zlib = require('node:zlib');
 const root = path.resolve(__dirname, '..');
 const port = Number(process.argv[2] || 8000);
 const pricingFile = process.argv[3] ? path.resolve(process.argv[3]) : path.join(os.tmpdir(), 'casa_clara_tabla_precios_envio_20k.json');
@@ -35,8 +36,23 @@ http.createServer((req, res) => {
   if (!file.startsWith(root + path.sep)) { res.writeHead(403).end('Forbidden'); return; }
   fs.stat(file, (error, stat) => {
     if (error || !stat.isFile()) { res.writeHead(404).end('Not found'); return; }
-    const headers = { 'Content-Type': types[path.extname(file).toLowerCase()] || 'application/octet-stream', 'X-Content-Type-Options':'nosniff' };
-    res.writeHead(200, headers);
-    fs.createReadStream(file).pipe(res);
+    const ext = path.extname(file).toLowerCase();
+    const mime = types[ext] || 'application/octet-stream';
+    const compressible = /^(?:\.html|\.css|\.js|\.json|\.svg|\.xml|\.txt|\.webmanifest)$/.test(ext);
+    const acceptsGzip = /\bgzip\b/i.test(String(req.headers['accept-encoding'] || ''));
+    const headers = {
+      'Content-Type': mime,
+      'X-Content-Type-Options': 'nosniff',
+      'Cache-Control': ext === '.html' ? 'public, max-age=0, must-revalidate' : 'public, max-age=31536000, immutable'
+    };
+    if (compressible && acceptsGzip) {
+      headers['Content-Encoding'] = 'gzip';
+      headers['Vary'] = 'Accept-Encoding';
+      res.writeHead(200, headers);
+      fs.createReadStream(file).pipe(zlib.createGzip({ level: 6 })).pipe(res);
+    } else {
+      res.writeHead(200, headers);
+      fs.createReadStream(file).pipe(res);
+    }
   });
 }).listen(port, '127.0.0.1', () => console.log(`Casa Clara disponible en http://127.0.0.1:${port}/ (solo en este equipo).`));

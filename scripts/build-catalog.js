@@ -146,7 +146,7 @@ function renderCard(p, validImages, root = ROOT) {
   const image = validImages[0];
   const catSlug = filterCategory(p);
   const numericPrice = productNumericPrice(p);
-  const searchTokens = [p.name, p.category, FILTER_CATEGORY_LABELS[catSlug], p.cardDescription || '', ...(p.draftFeatures || [])].join(' ');
+  const searchTokens = [p.name, p.id, p.dropiId ? String(p.dropiId) : '', p.category, FILTER_CATEGORY_LABELS[catSlug], p.cardDescription || '', ...(p.draftFeatures || [])].join(' ');
 
   if (p.status === 'draft') {
     const localImage = p.images.find((item) => item.previewSrc && fs.existsSync(path.resolve(root, item.previewSrc)));

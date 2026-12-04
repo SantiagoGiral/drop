@@ -1,6 +1,11 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Casa Clara">
-  <rect x="2" y="2" width="60" height="60" rx="20" fill="#bd5942"/>
-  <path d="M13 27L32 13L51 27V51H13V27Z" fill="#faf7f1"/>
-  <path d="M17 28.5L32 17.5L47 28.5V48H39.5V37.5C39.5 33.4 36.1 30 32 30C27.9 30 24.5 33.4 24.5 37.5V48H17V28.5Z" fill="none" stroke="#9f4432" stroke-width="2.2" stroke-linejoin="round"/>
-  <path d="M32 34.5L33.5 38.5L37.5 40L33.5 41.5L32 45.5L30.5 41.5L26.5 40L30.5 38.5Z" fill="#bd5942"/>
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Casa Clara">
+  <rect width="512" height="512" rx="112" fill="#34483A"/>
+  <path d="M245 384 C243 364 245 350 250 338" fill="none" stroke="#8E9F87" stroke-width="7.5" stroke-linecap="butt"/>
+  <path d="M244 345 C220 326 222 283 271 247 C295 289 288 331 248 347 Z" fill="#8E9F87"/>
+  <path d="M243 347 C248 326 255 304 264 282 C258 306 253 328 249 348 Z" fill="#34483A"/>
+  <path d="M122 241 L256 130 L390 241" fill="none" stroke="#F7F5EF" stroke-width="13" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <line x1="150" y1="218" x2="150" y2="384" stroke="#F7F5EF" stroke-width="13" stroke-linecap="butt"/>
+  <line x1="362" y1="218" x2="362" y2="384" stroke="#F7F5EF" stroke-width="13" stroke-linecap="butt"/>
+  <path d="M196 384 V276 A60 60 0 0 1 316 276 V384" fill="none" stroke="#F7F5EF" stroke-width="13" stroke-linecap="butt" stroke-linejoin="round"/>
+  <line x1="114" y1="384" x2="398" y2="384" stroke="#F7F5EF" stroke-width="13" stroke-linecap="butt"/>
 </svg>

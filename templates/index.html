@@ -4,112 +4,207 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Descubre organizadores para cocina, baño, limpieza, tecnología y hogar en Casa Clara Colombia. Catálogo con precios en COP y consulta directa por WhatsApp.">
+  <meta name="description" content="Descubre organizadores y productos para cocina, baño, limpieza, tecnología y hogar en Casa Clara Colombia. Catálogo con precios claros en COP y consulta directa por WhatsApp.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="theme-color" content="#bd5942">
+  <meta name="theme-color" content="#34483A">
   <meta name="geo.region" content="CO">
-  <title>Casa Clara | Organizadores y Productos para el Hogar en Colombia</title>
+  <title>Casa Clara | Premium Home &amp; Lifestyle en Colombia</title>
   <link rel="canonical" href="https://casaclara.com.co/">
   <link rel="alternate" hreflang="es-CO" href="https://casaclara.com.co/">
   <link rel="alternate" hreflang="x-default" href="https://casaclara.com.co/">
-  <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+  <link rel="icon" href="favicon.ico?v=20261204-4" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png?v=20261204-4">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png?v=20261204-4">
+  <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png?v=20261204-4">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261204-4">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png?v=20261204-4">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="preload" as="image" href="img/optimized/imagenDrop1.webp">
   {{HOME_SCHEMA}}
-  <link rel="stylesheet" href="css/styles.css?v=20261202-4">
-  <link rel="stylesheet" href="css/hero-carousel.css?v=20261202-3">
-  <link rel="stylesheet" href="css/draft-catalog.css?v=20261202-3">
-  <link rel="stylesheet" href="css/cart.css?v=20261202-3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap"></noscript>
+  <link rel="stylesheet" href="css/styles.css?v=20261204-3">
+  <link rel="stylesheet" href="css/hero-carousel.css?v=20261204-3">
+  <link rel="stylesheet" href="css/draft-catalog.css?v=20261204-3" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="css/cart.css?v=20261204-3" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="css/draft-catalog.css?v=20261204-3">
+    <link rel="stylesheet" href="css/cart.css?v=20261204-3">
+  </noscript>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CO">
   <meta property="og:site_name" content="Casa Clara">
-  <meta property="og:title" content="Casa Clara | Organizadores y Productos para el Hogar en Colombia">
-  <meta property="og:description" content="Catálogo curado de organizadores para cocina, baño, limpieza y hogar en Colombia. Consulta disponibilidad y pide por WhatsApp.">
+  <meta property="og:title" content="Casa Clara | Premium Home &amp; Lifestyle en Colombia">
+  <meta property="og:description" content="Catálogo curado de organizadores y artículos prácticos para cocina, baño, limpieza y hogar en Colombia. Consulta disponibilidad y pide por WhatsApp.">
   <meta property="og:url" content="https://casaclara.com.co/">
   <meta property="og:image" content="https://casaclara.com.co/img/og-casa-clara.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Casa Clara — Organización y productos prácticos para tu hogar en Colombia">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Casa Clara | Organizadores y Productos para el Hogar en Colombia">
+  <meta name="twitter:title" content="Casa Clara | Premium Home &amp; Lifestyle en Colombia">
   <meta name="twitter:description" content="Catálogo curado de organizadores para cocina, baño, limpieza y hogar en Colombia. Consulta directa por WhatsApp.">
   <meta name="twitter:image" content="https://casaclara.com.co/img/og-casa-clara.jpg">
   <script src="js/config.js?v=20261202-3" defer></script>
   <script src="js/main.js?v=20261202-3" defer></script>
   <script src="js/cart.js?v=20261202-3" defer></script>
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/animations.js?v=20261204-2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#productos">Ir al catálogo</a>
+
   <div class="announcement-bar" aria-label="Destacados Casa Clara">
     <div class="announcement-track">
-      <span>✦ Catálogo Casa Clara Colombia</span>
+      <span>✦ Casa Clara · Home &amp; Lifestyle Colombia</span>
       <span>•</span>
       <span>{{COUNT_ALL}} productos seleccionados para tu hogar</span>
       <span>•</span>
       <span>Precios claros en COP</span>
       <span>•</span>
-      <span>Consulta directa y rápida por WhatsApp</span>
+      <span>Consulta directa y personalizada por WhatsApp</span>
       <span>•</span>
       <span>Cocina · Baño · Limpieza · Tecnología · Hogar · Mascotas · Bienestar · Herramientas</span>
-      <span>✦ Catálogo Casa Clara Colombia</span>
+      <span>✦ Casa Clara · Home &amp; Lifestyle Colombia</span>
       <span>•</span>
       <span>{{COUNT_ALL}} productos seleccionados para tu hogar</span>
       <span>•</span>
       <span>Precios claros en COP</span>
       <span>•</span>
-      <span>Consulta directa y rápida por WhatsApp</span>
+      <span>Consulta directa y personalizada por WhatsApp</span>
       <span>•</span>
       <span>Cocina · Baño · Limpieza · Tecnología · Hogar · Mascotas · Bienestar · Herramientas</span>
     </div>
   </div>
+
   <div class="site-header-wrap">
     <header class="site-header">
       <a class="brand" href="#inicio" aria-label="Casa Clara, inicio">
-        <img class="brand-logo" src="img/logo-casa-clara-mark.png" alt="Logo Casa Clara" width="40" height="40">
+        <img class="brand-logo" src="favicon-96x96.png?v=20261204-4" alt="Logo Casa Clara" width="40" height="40">
         <span class="brand-text">
           <span class="brand-name">casa clara</span>
-          <span class="brand-tagline">HOGAR EN ORDEN</span>
+          <span class="brand-tagline">HOME &amp; LIFESTYLE</span>
         </span>
       </a>
+
       <nav class="site-nav" aria-label="Navegación principal">
-        <a class="nav-link" href="#destacados">Ofertas destacadas</a>
-        <a class="nav-link" href="#productos">Catálogo</a>
-        <a class="nav-link" href="#como-pedir">Cómo pedir</a>
-        <a class="nav-link" href="#preguntas">Preguntas</a>
-        <button type="button" class="header-cart-btn" data-cart-open aria-label="Abrir carrito de compras">
-          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-          <span class="header-cart-label">Carrito</span>
-          <span class="header-cart-badge is-empty" data-cart-count>0</span>
-        </button>
-        <a class="header-cta" href="#productos" data-whatsapp-general="Hola, quiero consultar sobre los productos del catálogo de Casa Clara.">WhatsApp <span aria-hidden="true">↗</span></a>
+        <div class="nav-links-group">
+          <a class="nav-link" href="#inicio">Inicio</a>
+          <a class="nav-link" href="#productos">Catálogo</a>
+          <div class="nav-dropdown" data-nav-dropdown>
+            <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-controls="categories-dropdown-panel" data-nav-dropdown-trigger>
+              <span>Categorías</span>
+              <svg class="nav-dropdown-chevron" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="nav-dropdown-panel" id="categories-dropdown-panel" role="region" aria-label="Categorías del catálogo" hidden>
+              <div class="nav-dropdown-grid">
+                <a class="nav-dropdown-item" href="#productos" data-footer-category="cocina"><span>Cocina</span><span class="nav-dropdown-count">{{COUNT_COCINA}}</span></a>
+                <a class="nav-dropdown-item" href="#productos" data-footer-category="bano"><span>Baño</span><span class="nav-dropdown-count">{{COUNT_BANO}}</span></a>
+                <a class="nav-dropdown-item" href="#productos" data-footer-category="limpieza"><span>Limpieza</span><span class="nav-dropdown-count">{{COUNT_LIMPIEZA}}</span></a>
+                <a class="nav-dropdown-item" href="#productos" data-footer-category="tecnologia"><span>Tecnología</span><span class="nav-dropdown-count">{{COUNT_TECNOLOGIA}}</span></a>
+                <a class="nav-dropdown-item" href="#productos" data-footer-category="hogar"><span>Hogar</span><span class="nav-dropdown-count">{{COUNT_HOGAR}}</span></a>
+                <a class="nav-dropdown-item" href="#productos" data-footer-category="mascotas"><span>Mascotas</span><span class="nav-dropdown-count">{{COUNT_MASCOTAS}}</span></a>
+                <a class="nav-dropdown-item" href="#productos" data-footer-category="bienestar"><span>Bienestar</span><span class="nav-dropdown-count">{{COUNT_BIENESTAR}}</span></a>
+                <a class="nav-dropdown-item" href="#productos" data-footer-category="herramientas"><span>Herramientas</span><span class="nav-dropdown-count">{{COUNT_HERRAMIENTAS}}</span></a>
+              </div>
+            </div>
+          </div>
+          <a class="nav-link" href="#destacados">Destacados</a>
+          <a class="nav-link" href="#contacto">Contacto</a>
+        </div>
+
+        <div class="header-actions">
+          <button type="button" class="header-icon-btn" data-header-search-focus aria-label="Buscar en el catálogo">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+          <button type="button" class="header-cart-btn" data-cart-open aria-label="Abrir carrito de compras">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="header-cart-label">Carrito</span>
+            <span class="header-cart-badge is-empty" data-cart-count>0</span>
+          </button>
+          <a class="header-cta" href="#productos" data-whatsapp-general="Hola, quiero consultar sobre los productos del catálogo de Casa Clara.">WhatsApp <span aria-hidden="true">↗</span></a>
+          <button type="button" class="mobile-menu-btn" data-mobile-menu-open aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Abrir menú de navegación">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
       </nav>
     </header>
     <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress-bar" data-scroll-progress></span></div>
   </div>
 
-  <main id="inicio">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> ORGANIZA TU HOGAR · COLOMBIA</p>
-        <h1 id="hero-title">Un espacio más ordenado, <em>cada día.</em></h1>
-        <p class="hero-description">Descubre soluciones prácticas para organizar tu cocina, baño, habitación y limpieza diaria. Consulta fotos, medidas y precios claros en COP directamente por WhatsApp.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#productos">Explorar catálogo <span aria-hidden="true">↓</span></a>
-          <a class="button button-outline" href="#como-pedir">¿Cómo pedir?</a>
+  <!-- Accessible Mobile Navigation Drawer -->
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop" hidden></div>
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" role="dialog" aria-modal="true" aria-label="Menú de navegación móvil" tabindex="-1" hidden>
+    <div class="mobile-nav-header">
+      <a class="brand" href="#inicio" data-mobile-nav-link>
+        <img class="brand-logo" src="favicon-96x96.png?v=20261204-4" alt="Logo Casa Clara" width="34" height="34">
+        <span class="brand-text">
+          <span class="brand-name">casa clara</span>
+          <span class="brand-tagline">HOME &amp; LIFESTYLE</span>
+        </span>
+      </a>
+      <button type="button" class="mobile-nav-close" data-mobile-menu-close aria-label="Cerrar menú">×</button>
+    </div>
+    <div class="mobile-nav-body">
+      <ul class="mobile-nav-list">
+        <li><a href="#inicio" data-mobile-nav-link>Inicio <span aria-hidden="true">→</span></a></li>
+        <li><a href="#destacados" data-mobile-nav-link>Productos destacados <span aria-hidden="true">→</span></a></li>
+        <li><a href="#productos" data-mobile-nav-link>Catálogo completo <span aria-hidden="true">→</span></a></li>
+        <li><a href="#como-pedir" data-mobile-nav-link>Cómo pedir <span aria-hidden="true">→</span></a></li>
+        <li><a href="#preguntas" data-mobile-nav-link>Preguntas frecuentes <span aria-hidden="true">→</span></a></li>
+        <li><a href="#contacto" data-mobile-nav-link>Contacto <span aria-hidden="true">→</span></a></li>
+      </ul>
+      <div>
+        <p class="mobile-nav-section-title">Explorar por categoría</p>
+        <div class="mobile-nav-cats">
+          <a href="#productos" data-footer-category="cocina" data-mobile-nav-link>Cocina ({{COUNT_COCINA}})</a>
+          <a href="#productos" data-footer-category="bano" data-mobile-nav-link>Baño ({{COUNT_BANO}})</a>
+          <a href="#productos" data-footer-category="limpieza" data-mobile-nav-link>Limpieza ({{COUNT_LIMPIEZA}})</a>
+          <a href="#productos" data-footer-category="tecnologia" data-mobile-nav-link>Tecnología ({{COUNT_TECNOLOGIA}})</a>
+          <a href="#productos" data-footer-category="hogar" data-mobile-nav-link>Hogar ({{COUNT_HOGAR}})</a>
+          <a href="#productos" data-footer-category="mascotas" data-mobile-nav-link>Mascotas ({{COUNT_MASCOTAS}})</a>
+          <a href="#productos" data-footer-category="bienestar" data-mobile-nav-link>Bienestar ({{COUNT_BIENESTAR}})</a>
+          <a href="#productos" data-footer-category="herramientas" data-mobile-nav-link>Herramientas ({{COUNT_HERRAMIENTAS}})</a>
         </div>
-        <ul class="hero-trust" aria-label="Ventajas de Casa Clara">
-          <li><strong>{{COUNT_ALL}}</strong> productos en catálogo</li>
-          <li><strong>COP</strong> precios transparentes</li>
-          <li><strong>Contraentrega</strong> o Nequi por WhatsApp</li>
+      </div>
+      <a class="button button-whatsapp" href="#productos" data-whatsapp-general="Hola, vengo desde Casa Clara y quiero consultar sobre un producto.">Consultar por WhatsApp <span aria-hidden="true">↗</span></a>
+    </div>
+  </aside>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title" data-hero-spotlight>
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="hero-spotlight" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow eyebrow-pill" data-gsap-hero-item><span class="eyebrow-dot"></span> CASA CLARA · COLOMBIA</p>
+        <h1 id="hero-title" class="hero-kinetic-title"><span class="kinetic-word">Tu</span> <span class="kinetic-word">hogar,</span> <span class="kinetic-word">tu</span> <span class="kinetic-word">espacio,</span> <em><span class="kinetic-word">tu</span> <span class="kinetic-word">estilo.</span></em></h1>
+        <p class="hero-description" data-gsap-hero-item>Descubre productos que hacen de cada espacio un lugar especial. Organizadores y soluciones prácticas para tu cocina, baño y hogar con precios claros en COP.</p>
+        <div class="hero-actions" data-gsap-hero-item>
+          <a class="button button-dark" href="#productos">Explorar colección <span class="btn-arrow" aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="#destacados">Ver productos destacados</a>
+        </div>
+        <ul class="hero-trust" data-gsap-hero-item aria-label="Información del catálogo Casa Clara">
+          <li class="hero-trust-item">
+            <strong data-count-up="{{COUNT_ALL}}">{{COUNT_ALL}}</strong>
+            <span>productos en catálogo</span>
+          </li>
+          <li class="hero-trust-item">
+            <strong>8</strong>
+            <span>espacios del hogar</span>
+          </li>
+          <li class="hero-trust-item">
+            <strong>COP</strong>
+            <span>consulta directa por WhatsApp</span>
+          </li>
         </ul>
       </div>
-      <div class="hero-art hero-product" data-hero-carousel aria-label="Productos destacados Casa Clara" aria-roledescription="carrusel">
+
+      <div class="hero-art hero-product" data-hero-carousel data-gsap-hero-stage aria-label="Productos destacados Casa Clara" aria-roledescription="carrusel">
         <span class="hero-photo-orbit" aria-hidden="true"></span>
+        <span class="hero-photo-orbit hero-photo-orbit--secondary" aria-hidden="true"></span>
         <div class="hero-photo" aria-live="off">{{HERO_SLIDES}}</div>
         <div class="hero-carousel-controls" aria-label="Controles del carrusel">
           <button type="button" data-hero-previous aria-label="Producto anterior">&#8592;</button>
@@ -121,11 +216,46 @@
       </div>
     </section>
 
+    <!-- Benefits & Trust (strictly factual commercial info) -->
+    <section class="value-strip" aria-label="Ventajas de consultar en Casa Clara">
+      <div class="value-strip-inner" data-gsap-stagger-group>
+        <div class="value-item" data-gsap-stagger-item>
+          <span class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+          <div>
+            <strong>Atención personalizada</strong>
+            <span>Consulta directa por WhatsApp para resolver dudas y variantes</span>
+          </div>
+        </div>
+        <div class="value-item" data-gsap-stagger-item>
+          <span class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <div>
+            <strong>Sin cobros automáticos</strong>
+            <span>Revisas tu resumen y confirmas tu consulta manualmente</span>
+          </div>
+        </div>
+        <div class="value-item" data-gsap-stagger-item>
+          <span class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
+          <div>
+            <strong>Opciones de entrega y pago</strong>
+            <span>Coordina pago contraentrega o transferencia al confirmar</span>
+          </div>
+        </div>
+        <div class="value-item" data-gsap-stagger-item>
+          <span class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div>
+            <strong>Precios claros en COP</strong>
+            <span>Información transparente publicada en cada ficha del catálogo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Offers -->
     <section class="offers-section" id="destacados" aria-labelledby="offers-title">
       <div class="offers-header">
-        <div class="section-heading">
+        <div class="section-heading" data-gsap-reveal>
           <p class="eyebrow"><span class="eyebrow-dot"></span> SELECCIÓN DESTACADA</p>
-          <h2 id="offers-title">Ofertas destacadas para tu hogar</h2>
+          <h2 id="offers-title">Productos destacados para tu hogar</h2>
         </div>
         <div class="offers-nav" aria-label="Controles del carrusel de ofertas">
           <button type="button" class="offers-arrow" data-offers-prev aria-label="Ofertas anteriores">&#8592;</button>
@@ -140,18 +270,54 @@
       <div class="offers-dots" data-offers-dots aria-label="Indicadores de diapositivas"></div>
     </section>
 
-    <section class="spaces-section" aria-labelledby="spaces-title">
-      <div class="section-heading">
-        <p class="eyebrow">EXPLORA POR ESPACIO</p>
-        <h2 id="spaces-title">Elige el ambiente que quieres transformar</h2>
+    <!-- Editorial Brand Narrative -->
+    <section class="editorial-section" aria-labelledby="editorial-title">
+      <div class="editorial-grid">
+        <div class="editorial-copy" data-gsap-reveal>
+          <p class="eyebrow">FILOSOFÍA CASA CLARA</p>
+          <h2 id="editorial-title">Pequeños detalles, <em>grandes espacios.</em></h2>
+          <p class="editorial-lead">El hogar se construye con detalles. Encuentra inspiración para cada rincón con una selección pensada para aportar orden, funcionalidad y armonía visual a tu día a día.</p>
+          <ul class="editorial-pillars">
+            <li>Organización práctica para cocina, baño y habitaciones.</li>
+            <li>Fichas con fotografías reales, medidas indicadas y precios en COP.</li>
+            <li>Atención cercana para confirmar variantes y disponibilidad antes de pedir.</li>
+          </ul>
+          <div class="editorial-actions">
+            <a class="button button-dark" href="#productos" data-footer-category="cocina">Ver Cocina</a>
+            <a class="button button-outline" href="#productos" data-footer-category="hogar">Ver Hogar</a>
+          </div>
+        </div>
+        <div class="editorial-mosaic" data-gsap-parallax-group>
+          <a class="editorial-tile editorial-tile--tall" href="productos/escurridor-de-platos.html" data-gsap-parallax="18">
+            <img src="img/optimized/imagenDrop1.webp" alt="Escurridor de platos metálico para cocina Casa Clara" width="800" height="800" loading="lazy" decoding="async">
+            <span class="editorial-tile-tag">Cocina en orden</span>
+          </a>
+          <a class="editorial-tile" href="productos/difusor-de-varitas-aires-del-monte-tai-2357946.html" data-gsap-parallax="-14">
+            <img src="img/optimized/dropi-preview/dropi-2357946.webp" alt="Difusor de varitas Aires del Monte Tai para bienestar" width="600" height="600" loading="lazy" decoding="async">
+            <span class="editorial-tile-tag">Bienestar</span>
+          </a>
+          <a class="editorial-tile" href="productos/organizador-de-bano.html" data-gsap-parallax="12">
+            <img src="img/Ba%C3%B1o/bn1.webp" alt="Organizador de baño Casa Clara" width="600" height="600" loading="lazy" decoding="async">
+            <span class="editorial-tile-tag">Baño y orden</span>
+          </a>
+        </div>
       </div>
-      <div class="spaces-grid">
+    </section>
+
+    <!-- Categories / Spaces Explorer -->
+    <section class="spaces-section" id="categorias" aria-labelledby="spaces-title">
+      <div class="section-heading" data-gsap-reveal>
+        <p class="eyebrow">EXPLORA POR ESPACIO</p>
+        <h2 id="spaces-title">Encuentra inspiración para cada rincón</h2>
+      </div>
+      <div class="spaces-grid" data-gsap-stagger-group>
         {{SPACE_CARDS}}
       </div>
     </section>
 
+    <!-- Complete Catalog -->
     <section class="product-section catalog-section" id="productos" aria-labelledby="products-title">
-      <div class="section-heading">
+      <div class="section-heading" data-gsap-reveal>
         <p class="eyebrow">CATÁLOGO CASA CLARA</p>
         <h2 id="products-title">Organización para cada espacio de tu hogar</h2>
         <p class="draft-catalog-note">Consulta los detalles de cada producto por WhatsApp; la tienda no crea pedidos automáticamente.</p>
@@ -161,7 +327,8 @@
         <div class="catalog-search-wrap">
           <label class="sr-only" for="catalog-search">Buscar productos en el catálogo</label>
           <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input id="catalog-search" class="catalog-search-input" type="search" placeholder="Buscar organizador, cocina, zapatero, lámpara…" autocomplete="off" data-catalog-search>
+          <input id="catalog-search" class="catalog-search-input" type="search" placeholder="Buscar por nombre, categoría o referencia (ej. cocina, zapatero, lámpara…)" autocomplete="off" data-catalog-search>
+          <button type="button" class="catalog-search-clear" data-catalog-search-clear aria-label="Limpiar búsqueda" hidden>×</button>
         </div>
         <div class="catalog-sort-wrap">
           <label class="sr-only" for="catalog-sort">Ordenar productos</label>
@@ -185,7 +352,11 @@
         <button class="catalog-filter" type="button" data-catalog-filter="bienestar" aria-pressed="false">Bienestar <span class="filter-count" data-filter-count="bienestar">{{COUNT_BIENESTAR}}</span></button>
         <button class="catalog-filter" type="button" data-catalog-filter="herramientas" aria-pressed="false">Herramientas <span class="filter-count" data-filter-count="herramientas">{{COUNT_HERRAMIENTAS}}</span></button>
       </div>
-      <p class="catalog-filter-status" id="catalog-filter-status" role="status" aria-live="polite">Mostrando todos los productos.</p>
+
+      <div class="catalog-status-bar">
+        <p class="catalog-filter-status" id="catalog-filter-status" role="status" aria-live="polite">Mostrando todos los productos.</p>
+        <button type="button" class="catalog-clear-filters" data-catalog-reset-inline hidden>Limpiar filtros ×</button>
+      </div>
 
       <div class="catalog-grid">
         {{PRODUCT_CARDS}}
@@ -198,71 +369,93 @@
 
       <div class="catalog-empty" id="catalog-empty" hidden>
         <p>No encontramos productos que coincidan con tu búsqueda.</p>
-        <button class="button button-outline" type="button" data-catalog-reset>Ver todos los productos</button>
+        <button class="button button-dark" type="button" data-catalog-reset>Ver todos los productos</button>
       </div>
     </section>
 
+    <!-- How to Order -->
     <section class="steps-section" id="como-pedir" aria-labelledby="steps-title">
-      <div class="section-heading">
+      <div class="section-heading" data-gsap-reveal>
         <p class="eyebrow">COMPRA SENCILLA Y DIRECTA</p>
         <h2 id="steps-title">Cómo consultar y pedir en Casa Clara</h2>
       </div>
-      <ol class="steps-grid">
-        <li class="step-card">
-          <span class="step-number">01</span>
+      <ol class="steps-grid" data-gsap-stagger-group>
+        <li class="step-card" data-gsap-stagger-item>
+          <div class="step-top">
+            <span class="step-number">01</span>
+            <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+          </div>
           <h3>Explora por espacio</h3>
           <p>Filtra por cocina, baño, limpieza, tecnología u hogar y revisa fotografías, características y medidas en cada ficha.</p>
         </li>
-        <li class="step-card">
-          <span class="step-number">02</span>
+        <li class="step-card" data-gsap-stagger-item>
+          <div class="step-top">
+            <span class="step-number">02</span>
+            <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
+          </div>
           <h3>Prepara tu consulta</h3>
-          <p>Elige color o tamaño si aplica y pulsa el botón de WhatsApp: abrimos un mensaje listo con el nombre y precio del producto.</p>
+          <p>Elige color o tamaño si aplica, agrégalo al carrito o pulsa WhatsApp: abrimos un mensaje listo con el nombre y precio del producto.</p>
         </li>
-        <li class="step-card">
-          <span class="step-number">03</span>
+        <li class="step-card" data-gsap-stagger-item>
+          <div class="step-top">
+            <span class="step-number">03</span>
+            <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
+          </div>
           <h3>Confirma directamente</h3>
           <p>Revisas y envías tu mensaje por WhatsApp para confirmar disponibilidad y coordinar tu pedido con atención personalizada.</p>
         </li>
       </ol>
     </section>
 
+    <!-- Accessible Smooth FAQ -->
     <section class="faq-section" id="preguntas" aria-labelledby="faq-title">
-      <div class="section-heading">
+      <div class="section-heading" data-gsap-reveal>
         <p class="eyebrow">PREGUNTAS FRECUENTES</p>
         <h2 id="faq-title">Resolvemos tus dudas antes de consultar</h2>
       </div>
-      <div class="faq-list">
-        <details class="faq-item" open>
-          <summary>¿Cómo puedo pedir un producto en Casa Clara?</summary>
-          <p>Selecciona el producto que te interesa, revisa sus especificaciones y haz clic en «Pedir por WhatsApp». Se abrirá WhatsApp con un mensaje preparado con el nombre y precio para que puedas revisarlo y enviarlo directamente.</p>
+      <div class="faq-list" data-smooth-accordion data-gsap-stagger-group>
+        <details class="faq-item" data-gsap-stagger-item open>
+          <summary><span>¿Cómo puedo pedir un producto en Casa Clara?</span><span class="faq-toggle-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>Selecciona el producto que te interesa, revisa sus especificaciones y haz clic en «Pedir por WhatsApp». Se abrirá WhatsApp con un mensaje preparado con el nombre y precio para que puedas revisarlo y enviarlo directamente.</p></div>
         </details>
-        <details class="faq-item">
-          <summary>¿En qué moneda están los precios publicados?</summary>
-          <p>Todos los precios visibles en el catálogo están expresados en pesos colombianos (COP).</p>
+        <details class="faq-item" data-gsap-stagger-item>
+          <summary><span>¿En qué moneda están los precios publicados?</span><span class="faq-toggle-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>Todos los precios visibles en el catálogo están expresados en pesos colombianos (COP).</p></div>
         </details>
-        <details class="faq-item">
-          <summary>¿Cómo confirmo colores, tamaños o variantes disponibles?</summary>
-          <p>En los productos con opciones de color o tamaño puedes seleccionar tu preferencia antes de pulsar WhatsApp. La disponibilidad exacta de cada variante se confirma directamente al atender tu consulta.</p>
+        <details class="faq-item" data-gsap-stagger-item>
+          <summary><span>¿Cómo confirmo colores, tamaños o variantes disponibles?</span><span class="faq-toggle-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>En los productos con opciones de color o tamaño puedes seleccionar tu preferencia antes de pulsar WhatsApp. La disponibilidad exacta de cada variante se confirma directamente al atender tu consulta.</p></div>
         </details>
-        <details class="faq-item">
-          <summary>¿La página realiza cobros o crea pedidos automáticamente?</summary>
-          <p>No. Casa Clara funciona como catálogo informativo con consulta directa por WhatsApp: ningún botón realiza cobros ni registra pedidos sin que tú revises y envíes el mensaje.</p>
+        <details class="faq-item" data-gsap-stagger-item>
+          <summary><span>¿La página realiza cobros o crea pedidos automáticamente?</span><span class="faq-toggle-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>No. Casa Clara funciona como catálogo informativo con consulta directa por WhatsApp: ningún botón realiza cobros ni registra pedidos sin que tú revises y envíes el mensaje.</p></div>
         </details>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer-wrap">
-    <footer class="site-footer">
+  <footer class="site-footer-wrap" id="contacto">
+    <div class="site-footer">
       <div class="footer-col footer-about">
         <a class="brand footer-brand" href="#inicio" aria-label="Casa Clara, volver arriba">
-          <img class="brand-logo" src="img/logo-casa-clara-mark.png" alt="Logo Casa Clara" width="36" height="36">
+          <img class="brand-logo" src="favicon-96x96.png?v=20261204-4" alt="Logo Casa Clara" width="36" height="36" loading="lazy">
           <span class="brand-text">
             <span class="brand-name">casa clara</span>
-            <span class="brand-tagline">HOGAR EN ORDEN</span>
+            <span class="brand-tagline">HOME &amp; LIFESTYLE</span>
           </span>
         </a>
-        <p class="footer-copy">Organizadores y artículos prácticos seleccionados para mantener tu hogar ordenado cada día en Colombia.</p>
+        <p class="footer-copy">Organizadores y artículos prácticos seleccionados para mantener cada espacio de tu hogar en orden en Colombia.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Navegación</h3>
+        <ul class="footer-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#destacados">Productos destacados</a></li>
+          <li><a href="#categorias">Espacios del hogar</a></li>
+          <li><a href="#productos">Catálogo completo</a></li>
+          <li><a href="#como-pedir">Cómo pedir</a></li>
+          <li><a href="#preguntas">Preguntas frecuentes</a></li>
+        </ul>
       </div>
       <div class="footer-col">
         <h3>Categorías</h3>
@@ -278,19 +471,23 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h3>Atención</h3>
+        <h3>Atención y contacto</h3>
         <ul class="footer-links">
-          <li><a href="#como-pedir">Cómo pedir</a></li>
-          <li><a href="#preguntas">Preguntas frecuentes</a></li>
           <li><a href="#productos" data-whatsapp-general="Hola, quiero consultar sobre los productos de Casa Clara.">Consultar por WhatsApp ↗</a></li>
+          <li><a href="#preguntas">Información comercial</a></li>
         </ul>
+        <p class="footer-note" style="margin-top:14px">Catálogo informativo con precios en pesos colombianos (COP). Ningún botón realiza cobros automáticos en línea; toda consulta se confirma directamente por WhatsApp.</p>
       </div>
-    </footer>
+    </div>
     <div class="footer-bottom">
-      <span>Consulta directa por WhatsApp · Precios en COP</span>
+      <span>Casa Clara Colombia · Consulta directa por WhatsApp · Precios en COP</span>
       <span>© <span id="year"></span> Casa Clara. Todos los derechos reservados.</span>
     </div>
   </footer>
+
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Volver arriba" hidden>
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
 
   <a class="floating-whatsapp" href="#productos" data-whatsapp-general="Hola, vengo de la página de Casa Clara y quiero consultar por un producto." aria-label="Consultar por WhatsApp">
     <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.78 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.21-4.96-4.41-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.66.5.24.58.82 2 .89 2.14.07.15.12.32.02.51-.09.19-.14.31-.29.48-.15.17-.31.38-.44.51-.14.15-.3.3-.13.59.17.29.76 1.26 1.63 2.04 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg>

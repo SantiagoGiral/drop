@@ -18,10 +18,16 @@
     "Tolima", "Valle del Cauca", "Vaupés", "Vichada"
   ];
 
+  const clampQty = (val) => Math.min(99, Math.max(1, Math.floor(Number(val) || 1)));
+
   const loadCart = () => {
     try {
       const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
-      return Array.isArray(raw) ? raw.filter((item) => item && item.id && item.qty > 0) : [];
+      return Array.isArray(raw)
+        ? raw
+            .filter((item) => item && item.id && Number(item.qty) > 0)
+            .map((item) => ({ ...item, qty: clampQty(item.qty), price: Math.max(0, Number(item.price) || 0) }))
+        : [];
     } catch {
       return [];
     }
@@ -106,35 +112,38 @@
     }, 280);
   };
 
-  const addItem = ({ id, name, price, priceLabel, image, variant }) => {
+  const addItem = ({ id, name, price, priceLabel, image, variant, qty = 1 }) => {
+    const safeQty = clampQty(qty);
+    const safePrice = Math.max(0, Number(price) || 0);
     const key = variant ? `${id}::${variant}` : id;
     const existing = cart.find((item) => item.key === key);
     if (existing) {
-      existing.qty += 1;
+      existing.qty = clampQty(existing.qty + safeQty);
     } else {
       cart.push({
         key,
         id,
         name,
-        price: Number(price) || 0,
+        price: safePrice,
         priceLabel: priceLabel || "Precio",
         image: image || "",
         variant: variant || "",
-        qty: 1
+        qty: safeQty
       });
     }
     saveCart();
     updateBadges(true);
-    trackEvent("AddToCart", { content_name: name, content_ids: [id], value: Number(price) || 0, currency: "COP" });
+    trackEvent("AddToCart", { content_name: name, content_ids: [id], value: safePrice * safeQty, currency: "COP" });
     if (drawer && !drawer.hidden) renderDrawer();
-    showToast(`Agregado: ${name}`);
+    showToast(safeQty > 1 ? `Agregados ${safeQty} × ${name}` : `Agregado: ${name}`);
   };
 
   const changeQty = (key, delta) => {
     const idx = cart.findIndex((i) => i.key === key);
     if (idx === -1) return;
-    cart[idx].qty += delta;
-    if (cart[idx].qty <= 0) cart.splice(idx, 1);
+    const nextQty = cart[idx].qty + delta;
+    if (nextQty <= 0) cart.splice(idx, 1);
+    else cart[idx].qty = clampQty(nextQty);
     saveCart();
     updateBadges(false);
     renderDrawer();
@@ -394,13 +403,17 @@
         if (activeColor) selectedVariant = activeColor.dataset.colorValue || "";
       }
 
+      const detailQtyEl = addBtn.closest(".product-detail-actions") ? document.querySelector("[data-detail-qty-input]") : null;
+      const requestedQty = detailQtyEl ? clampQty(detailQtyEl.value) : 1;
+
       addItem({
         id: addBtn.dataset.cartId,
         name: addBtn.dataset.cartName,
         price: Number(addBtn.dataset.cartPrice || 0),
         priceLabel: addBtn.dataset.cartPriceLabel || "Precio",
         image: addBtn.dataset.cartImage || "",
-        variant: selectedVariant
+        variant: selectedVariant,
+        qty: requestedQty
       });
 
       const originalHtml = addBtn.dataset.originalHtml || addBtn.innerHTML;

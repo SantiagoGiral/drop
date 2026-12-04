@@ -9,7 +9,7 @@ window.STORE_CONFIG = {
     onlineGateway: null // Listo para "wompi" o "mercadopago" cuando actives pasarela
   },
   tracking: {
-    metaPixelId: null,   // Pega aquí tu ID de Meta Pixel cuando lances campañas
+    metaPixelId: "1132001369631154",
     tiktokPixelId: null  // Pega aquí tu ID de TikTok Pixel cuando lances campañas
   }
 };

@@ -622,8 +622,13 @@ function buildOutputs(root = ROOT) {
     outputs.set(`productos/${p.slug}.html`, `${MARKER}\n${renderDraftProduct(productTemplate, p, images, { root, allProducts: allCatalogProducts })}`);
   }
 
+  const staticPolicyPages = fs.existsSync(path.join(root, 'politica-de-devoluciones.html'))
+    ? [`  <url>\n    <loc>${SITE_URL}/politica-de-devoluciones.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`]
+    : [];
+
   const sitemapEntries = [
     `  <url>\n    <loc>${SITE_URL}/</loc>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
+    ...staticPolicyPages,
     ...allCatalogProducts.map((p) => {
       const img = primaryProductImage(p, root);
       const imageXml = img?.src

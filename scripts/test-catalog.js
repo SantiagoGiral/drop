@@ -87,7 +87,7 @@ for (const filename of publicFiles) {
   assert.ok(!/(supplierCost|providerCost|shippingCost|commissionRate|fixedFee|targetProfit|costo del proveedor|flete estimado|comisión porcentual)/i.test(content), `sin datos/campos de calculadora en ${filename}`);
 }
 
-for (const filename of ['index.html', ...published.map((p) => `productos/${p.slug}.html`)]) {
+for (const filename of ['index.html', 'politica-de-devoluciones.html', ...published.map((p) => `productos/${p.slug}.html`)]) {
   const html = fs.readFileSync(path.join(root, filename), 'utf8');
   for (const match of html.matchAll(/<(?:img|source)\b[^>]*>/g)) assert.match(match[0], /\balt="[^"]*"/, `${filename}: cada imagen tiene alt`);
   for (const match of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
@@ -101,7 +101,10 @@ for (const filename of ['index.html', ...published.map((p) => `productos/${p.slu
 
 const sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
 const homepage = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-assert.equal((sitemap.match(/<loc>/g) || []).length, totalProducts + 1, `sitemap incluye portada y ${totalProducts} fichas enlazadas`);
+assert.ok(fs.existsSync(path.join(root, 'politica-de-devoluciones.html')), 'existe la página de política de devoluciones');
+assert.ok(sitemap.includes('https://casaclara.com.co/politica-de-devoluciones.html'), 'sitemap incluye la política de devoluciones');
+assert.ok(homepage.includes('href="politica-de-devoluciones.html"'), 'portada enlaza a la política de devoluciones');
+assert.equal((sitemap.match(/<loc>/g) || []).length, totalProducts + 2, `sitemap incluye portada, política de devoluciones y ${totalProducts} fichas enlazadas`);
 assert.ok(sitemap.includes('xmlns:image=') && sitemap.includes('<image:loc>'), 'el sitemap incluye imágenes de productos para Google Images');
 assert.equal((homepage.match(/class="catalog-card"/g) || []).length, totalProducts, `portada muestra ${totalProducts} productos publicados`);
 assert.ok(!homepage.includes('preview-card'), 'no quedan tarjetas en modo borrador');

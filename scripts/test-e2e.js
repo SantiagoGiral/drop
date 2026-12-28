@@ -175,7 +175,7 @@ async function main() {
     assert.equal(homeMetrics.hasScrollTrigger, true, 'ScrollTrigger cargado correctamente');
     assert.equal(homeMetrics.h1, 'Tu hogar, tu espacio, tu estilo.', 'H1 principal correcto');
     assert.equal(homeMetrics.brokenVisibleImages.length, 0, `sin imágenes rotas: ${homeMetrics.brokenVisibleImages}`);
-    assert.match(homeMetrics.whatsappGeneralHref || '', /^https:\/\/wa\.me\/573146593348\?text=/, 'WhatsApp general configurado');
+    assert.match(homeMetrics.whatsappGeneralHref || '', /^https:\/\/wa\.me\/573005434608\?text=/, 'WhatsApp general configurado');
     assert.equal(homeMetrics.footerCols, 4, 'footer con 4 columnas');
 
     await client.screenshot('e2e-home-1440.png');

@@ -137,7 +137,7 @@ assert.ok(homepage.includes('img/logo-casa-clara-mark.png'), 'la portada integra
 assert.ok(homepage.includes('"@type":"Organization"') && homepage.includes('"@type":"WebSite"') && homepage.includes('"@type":"ItemList"') && homepage.includes('"@type":"FAQPage"'), 'la portada incluye datos estructurados completos para Google');
 assert.ok(homepage.includes('data-catalog-search') && homepage.includes('data-catalog-sort'), 'la portada incluye buscador y selector de ordenamiento');
 assert.match(homepage, /js\/main\.js\?v=20261202-3/, 'la portada carga la versión actualizada del JavaScript');
-assert.match(homepage, /js\/config\.js\?v=20261202-3/, 'la portada carga la versión actualizada de config.js');
+assert.match(homepage, /js\/config\.js\?v=20261228-1/, 'la portada carga la versión actualizada de config.js');
 assert.match(homepage, /js\/cart\.js\?v=20261202-3/, 'la portada carga el módulo de carrito y checkout');
 assert.ok(homepage.includes('id="cart-drawer"') && homepage.includes('data-add-to-cart'), 'la portada incluye el carrito deslizable y botones para agregar');
 assert.ok(homepage.includes('data-offers-slider') && homepage.includes('class="spaces-grid"'), 'la portada incluye el carrusel de ofertas destacadas y explorador de espacios');

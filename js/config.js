@@ -1,7 +1,7 @@
 ﻿// Cambia estos valores cuando quieras actualizar el WhatsApp o los píxeles de pauta.
 // Usa el formato internacional, solo con dígitos y sin el signo +.
 window.STORE_CONFIG = {
-  whatsappNumber: "573146593348",
+  whatsappNumber: "573005434608",
   currency: "COP",
   paymentMethods: {
     cod: true,
